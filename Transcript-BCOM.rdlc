@@ -1,0 +1,212 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="CompName">
+          <DataField>CompName</DataField>
+        </Field>
+        <Field Name="CompPic">
+          <DataField>CompPic</DataField>
+        </Field>
+        <Field Name="No_Customer">
+          <DataField>No_Customer</DataField>
+        </Field>
+        <Field Name="Name_Customer">
+          <DataField>Name_Customer</DataField>
+        </Field>
+        <Field Name="RegDate">
+          <DataField>RegDate</DataField>
+        </Field>
+        <Field Name="CurrentProgramme_Customer">
+          <DataField>CurrentProgramme_Customer</DataField>
+        </Field>
+        <Field Name="Status">
+          <DataField>Status</DataField>
+        </Field>
+        <Field Name="GraduationDate">
+          <DataField>GraduationDate</DataField>
+        </Field>
+        <Field Name="ProgName">
+          <DataField>ProgName</DataField>
+        </Field>
+        <Field Name="globalmension">
+          <DataField>globalmension</DataField>
+        </Field>
+        <Field Name="Student_Status">
+          <DataField>Student_Status</DataField>
+        </Field>
+        <Field Name="Faculty_">
+          <DataField>Faculty_</DataField>
+        </Field>
+        <Field Name="Recommendation_">
+          <DataField>Recommendation_</DataField>
+        </Field>
+        <Field Name="GDesc_1">
+          <DataField>GDesc_1</DataField>
+        </Field>
+        <Field Name="GDesc_2">
+          <DataField>GDesc_2</DataField>
+        </Field>
+        <Field Name="GDesc_3">
+          <DataField>GDesc_3</DataField>
+        </Field>
+        <Field Name="GDesc_4">
+          <DataField>GDesc_4</DataField>
+        </Field>
+        <Field Name="GDesc_5">
+          <DataField>GDesc_5</DataField>
+        </Field>
+        <Field Name="GCode_1">
+          <DataField>GCode_1</DataField>
+        </Field>
+        <Field Name="GCode_2">
+          <DataField>GCode_2</DataField>
+        </Field>
+        <Field Name="GCode_3">
+          <DataField>GCode_3</DataField>
+        </Field>
+        <Field Name="GCode_4">
+          <DataField>GCode_4</DataField>
+        </Field>
+        <Field Name="GCode_5">
+          <DataField>GCode_5</DataField>
+        </Field>
+        <Field Name="GRange_1">
+          <DataField>GRange_1</DataField>
+        </Field>
+        <Field Name="GRange_2">
+          <DataField>GRange_2</DataField>
+        </Field>
+        <Field Name="GRange_3">
+          <DataField>GRange_3</DataField>
+        </Field>
+        <Field Name="GRange_4">
+          <DataField>GRange_4</DataField>
+        </Field>
+        <Field Name="GRange_5">
+          <DataField>GRange_5</DataField>
+        </Field>
+        <Field Name="UnitCode_">
+          <DataField>UnitCode_</DataField>
+        </Field>
+        <Field Name="UnitName_">
+          <DataField>UnitName_</DataField>
+        </Field>
+        <Field Name="UnitNo_">
+          <DataField>UnitNo_</DataField>
+        </Field>
+        <Field Name="Grade_">
+          <DataField>Grade_</DataField>
+        </Field>
+        <Field Name="GB_1">
+          <DataField>GB_1</DataField>
+        </Field>
+        <Field Name="GB_2">
+          <DataField>GB_2</DataField>
+        </Field>
+        <Field Name="GB_3">
+          <DataField>GB_3</DataField>
+        </Field>
+        <Field Name="GB_4">
+          <DataField>GB_4</DataField>
+        </Field>
+        <Field Name="GB_5">
+          <DataField>GB_5</DataField>
+        </Field>
+        <Field Name="GB2_1">
+          <DataField>GB2_1</DataField>
+        </Field>
+        <Field Name="GB2_2">
+          <DataField>GB2_2</DataField>
+        </Field>
+        <Field Name="GB2_3">
+          <DataField>GB2_3</DataField>
+        </Field>
+        <Field Name="GB2_4">
+          <DataField>GB2_4</DataField>
+        </Field>
+        <Field Name="GB2_5">
+          <DataField>GB2_5</DataField>
+        </Field>
+        <Field Name="StudentUnitsExemptionsUnits_">
+          <DataField>StudentUnitsExemptionsUnits_</DataField>
+        </Field>
+        <Field Name="UnitNameExemptions_">
+          <DataField>UnitNameExemptions_</DataField>
+        </Field>
+        <Field Name="UnitNoExemptions_">
+          <DataField>UnitNoExemptions_</DataField>
+        </Field>
+        <Field Name="Exempt_">
+          <DataField>Exempt_</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

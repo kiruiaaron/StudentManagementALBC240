@@ -1,0 +1,473 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="PayPeriodtext">
+          <DataField>PayPeriodtext</DataField>
+        </Field>
+        <Field Name="EmployeeNo_">
+          <DataField>EmployeeNo_</DataField>
+        </Field>
+        <Field Name="Name">
+          <DataField>Name</DataField>
+        </Field>
+        <Field Name="Dept">
+          <DataField>Dept</DataField>
+        </Field>
+        <Field Name="BasicPay">
+          <DataField>BasicPay</DataField>
+        </Field>
+        <Field Name="EmpArray">
+          <DataField>EmpArray</DataField>
+        </Field>
+        <Field Name="EmpArrayFormat">
+          <DataField>EmpArrayFormat</DataField>
+        </Field>
+        <Field Name="ArrEanings1">
+          <DataField>ArrEanings1</DataField>
+        </Field>
+        <Field Name="ArrEanings2">
+          <DataField>ArrEanings2</DataField>
+        </Field>
+        <Field Name="ArrEanings3">
+          <DataField>ArrEanings3</DataField>
+        </Field>
+        <Field Name="ArrEanings4">
+          <DataField>ArrEanings4</DataField>
+        </Field>
+        <Field Name="ArrEanings5">
+          <DataField>ArrEanings5</DataField>
+        </Field>
+        <Field Name="ArrEanings6">
+          <DataField>ArrEanings6</DataField>
+        </Field>
+        <Field Name="ArrEanings7">
+          <DataField>ArrEanings7</DataField>
+        </Field>
+        <Field Name="ArrEanings8">
+          <DataField>ArrEanings8</DataField>
+        </Field>
+        <Field Name="ArrEanings9">
+          <DataField>ArrEanings9</DataField>
+        </Field>
+        <Field Name="ArrEanings10">
+          <DataField>ArrEanings10</DataField>
+        </Field>
+        <Field Name="ArrEanings11">
+          <DataField>ArrEanings11</DataField>
+        </Field>
+        <Field Name="ArrEanings12">
+          <DataField>ArrEanings12</DataField>
+        </Field>
+        <Field Name="ArrEanings13">
+          <DataField>ArrEanings13</DataField>
+        </Field>
+        <Field Name="ArrEanings14">
+          <DataField>ArrEanings14</DataField>
+        </Field>
+        <Field Name="ArrEanings15">
+          <DataField>ArrEanings15</DataField>
+        </Field>
+        <Field Name="ArrEanings16">
+          <DataField>ArrEanings16</DataField>
+        </Field>
+        <Field Name="ArrEanings17">
+          <DataField>ArrEanings17</DataField>
+        </Field>
+        <Field Name="ArrEanings18">
+          <DataField>ArrEanings18</DataField>
+        </Field>
+        <Field Name="ArrEanings19">
+          <DataField>ArrEanings19</DataField>
+        </Field>
+        <Field Name="ArrEanings20">
+          <DataField>ArrEanings20</DataField>
+        </Field>
+        <Field Name="ArrEanings21">
+          <DataField>ArrEanings21</DataField>
+        </Field>
+        <Field Name="ArrEanings22">
+          <DataField>ArrEanings22</DataField>
+        </Field>
+        <Field Name="ArrEanings23">
+          <DataField>ArrEanings23</DataField>
+        </Field>
+        <Field Name="ArrEanings24">
+          <DataField>ArrEanings24</DataField>
+        </Field>
+        <Field Name="ArrEanings25">
+          <DataField>ArrEanings25</DataField>
+        </Field>
+        <Field Name="ArrEanings26">
+          <DataField>ArrEanings26</DataField>
+        </Field>
+        <Field Name="ArrEanings27">
+          <DataField>ArrEanings27</DataField>
+        </Field>
+        <Field Name="ArrEanings28">
+          <DataField>ArrEanings28</DataField>
+        </Field>
+        <Field Name="ArrEanings29">
+          <DataField>ArrEanings29</DataField>
+        </Field>
+        <Field Name="ArrEanings30">
+          <DataField>ArrEanings30</DataField>
+        </Field>
+        <Field Name="ArrEanings31">
+          <DataField>ArrEanings31</DataField>
+        </Field>
+        <Field Name="ArrEanings32">
+          <DataField>ArrEanings32</DataField>
+        </Field>
+        <Field Name="ArrEanings33">
+          <DataField>ArrEanings33</DataField>
+        </Field>
+        <Field Name="ArrEanings34">
+          <DataField>ArrEanings34</DataField>
+        </Field>
+        <Field Name="ArrEanings35">
+          <DataField>ArrEanings35</DataField>
+        </Field>
+        <Field Name="ArrEanings36">
+          <DataField>ArrEanings36</DataField>
+        </Field>
+        <Field Name="ArrEanings37">
+          <DataField>ArrEanings37</DataField>
+        </Field>
+        <Field Name="ArrEanings38">
+          <DataField>ArrEanings38</DataField>
+        </Field>
+        <Field Name="ArrEanings39">
+          <DataField>ArrEanings39</DataField>
+        </Field>
+        <Field Name="ArrEanings40">
+          <DataField>ArrEanings40</DataField>
+        </Field>
+        <Field Name="ArrEanings41">
+          <DataField>ArrEanings41</DataField>
+        </Field>
+        <Field Name="ArrEanings42">
+          <DataField>ArrEanings42</DataField>
+        </Field>
+        <Field Name="ArrEanings43">
+          <DataField>ArrEanings43</DataField>
+        </Field>
+        <Field Name="ArrEanings44">
+          <DataField>ArrEanings44</DataField>
+        </Field>
+        <Field Name="ArrEanings45">
+          <DataField>ArrEanings45</DataField>
+        </Field>
+        <Field Name="ArrEanings46">
+          <DataField>ArrEanings46</DataField>
+        </Field>
+        <Field Name="ArrEanings47">
+          <DataField>ArrEanings47</DataField>
+        </Field>
+        <Field Name="ArrEanings48">
+          <DataField>ArrEanings48</DataField>
+        </Field>
+        <Field Name="ArrEanings49">
+          <DataField>ArrEanings49</DataField>
+        </Field>
+        <Field Name="ArrEanings50">
+          <DataField>ArrEanings50</DataField>
+        </Field>
+        <Field Name="ArrEanings51">
+          <DataField>ArrEanings51</DataField>
+        </Field>
+        <Field Name="ArrEanings52">
+          <DataField>ArrEanings52</DataField>
+        </Field>
+        <Field Name="ArrEanings53">
+          <DataField>ArrEanings53</DataField>
+        </Field>
+        <Field Name="ArrEanings54">
+          <DataField>ArrEanings54</DataField>
+        </Field>
+        <Field Name="ArrEanings55">
+          <DataField>ArrEanings55</DataField>
+        </Field>
+        <Field Name="ArrEanings56">
+          <DataField>ArrEanings56</DataField>
+        </Field>
+        <Field Name="ArrEanings57">
+          <DataField>ArrEanings57</DataField>
+        </Field>
+        <Field Name="ArrEanings58">
+          <DataField>ArrEanings58</DataField>
+        </Field>
+        <Field Name="ArrEanings59">
+          <DataField>ArrEanings59</DataField>
+        </Field>
+        <Field Name="ArrEanings60">
+          <DataField>ArrEanings60</DataField>
+        </Field>
+        <Field Name="ArrEanings61">
+          <DataField>ArrEanings61</DataField>
+        </Field>
+        <Field Name="ArrEanings62">
+          <DataField>ArrEanings62</DataField>
+        </Field>
+        <Field Name="ArrEanings63">
+          <DataField>ArrEanings63</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt1">
+          <DataField>ArrEaningsAmt1</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt2">
+          <DataField>ArrEaningsAmt2</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt3">
+          <DataField>ArrEaningsAmt3</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt4">
+          <DataField>ArrEaningsAmt4</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt5">
+          <DataField>ArrEaningsAmt5</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt6">
+          <DataField>ArrEaningsAmt6</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt7">
+          <DataField>ArrEaningsAmt7</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt8">
+          <DataField>ArrEaningsAmt8</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt9">
+          <DataField>ArrEaningsAmt9</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt10">
+          <DataField>ArrEaningsAmt10</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt11">
+          <DataField>ArrEaningsAmt11</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt12">
+          <DataField>ArrEaningsAmt12</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt13">
+          <DataField>ArrEaningsAmt13</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt14">
+          <DataField>ArrEaningsAmt14</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt15">
+          <DataField>ArrEaningsAmt15</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt16">
+          <DataField>ArrEaningsAmt16</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt17">
+          <DataField>ArrEaningsAmt17</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt18">
+          <DataField>ArrEaningsAmt18</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt19">
+          <DataField>ArrEaningsAmt19</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt20">
+          <DataField>ArrEaningsAmt20</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt21">
+          <DataField>ArrEaningsAmt21</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt22">
+          <DataField>ArrEaningsAmt22</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt23">
+          <DataField>ArrEaningsAmt23</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt24">
+          <DataField>ArrEaningsAmt24</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt25">
+          <DataField>ArrEaningsAmt25</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt26">
+          <DataField>ArrEaningsAmt26</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt27">
+          <DataField>ArrEaningsAmt27</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt28">
+          <DataField>ArrEaningsAmt28</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt29">
+          <DataField>ArrEaningsAmt29</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt30">
+          <DataField>ArrEaningsAmt30</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt31">
+          <DataField>ArrEaningsAmt31</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt32">
+          <DataField>ArrEaningsAmt32</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt33">
+          <DataField>ArrEaningsAmt33</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt34">
+          <DataField>ArrEaningsAmt34</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt35">
+          <DataField>ArrEaningsAmt35</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt36">
+          <DataField>ArrEaningsAmt36</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt37">
+          <DataField>ArrEaningsAmt37</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt38">
+          <DataField>ArrEaningsAmt38</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt39">
+          <DataField>ArrEaningsAmt39</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt40">
+          <DataField>ArrEaningsAmt40</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt41">
+          <DataField>ArrEaningsAmt41</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt42">
+          <DataField>ArrEaningsAmt42</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt43">
+          <DataField>ArrEaningsAmt43</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt44">
+          <DataField>ArrEaningsAmt44</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt45">
+          <DataField>ArrEaningsAmt45</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt46">
+          <DataField>ArrEaningsAmt46</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt47">
+          <DataField>ArrEaningsAmt47</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt48">
+          <DataField>ArrEaningsAmt48</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt49">
+          <DataField>ArrEaningsAmt49</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt50">
+          <DataField>ArrEaningsAmt50</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt51">
+          <DataField>ArrEaningsAmt51</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt52">
+          <DataField>ArrEaningsAmt52</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt53">
+          <DataField>ArrEaningsAmt53</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt54">
+          <DataField>ArrEaningsAmt54</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt55">
+          <DataField>ArrEaningsAmt55</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt56">
+          <DataField>ArrEaningsAmt56</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt57">
+          <DataField>ArrEaningsAmt57</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt58">
+          <DataField>ArrEaningsAmt58</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt59">
+          <DataField>ArrEaningsAmt59</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt60">
+          <DataField>ArrEaningsAmt60</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt61">
+          <DataField>ArrEaningsAmt61</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt62">
+          <DataField>ArrEaningsAmt62</DataField>
+        </Field>
+        <Field Name="ArrEaningsAmt63">
+          <DataField>ArrEaningsAmt63</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

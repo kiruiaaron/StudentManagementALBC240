@@ -1,0 +1,187 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="No_ACAClearance">
+          <DataField>No_ACAClearance</DataField>
+        </Field>
+        <Field Name="Programme_ACAClearance">
+          <DataField>Programme_ACAClearance</DataField>
+        </Field>
+        <Field Name="Name_ACAClearance">
+          <DataField>Name_ACAClearance</DataField>
+        </Field>
+        <Field Name="GlobalDimension1Code_ACAClearance">
+          <DataField>GlobalDimension1Code_ACAClearance</DataField>
+        </Field>
+        <Field Name="GlobalDimension2Code_ACAClearance">
+          <DataField>GlobalDimension2Code_ACAClearance</DataField>
+        </Field>
+        <Field Name="ClearedforGraduation_ACAClearance">
+          <DataField>ClearedforGraduation_ACAClearance</DataField>
+        </Field>
+        <Field Name="GraduationPeriod_ACAClearance">
+          <DataField>GraduationPeriod_ACAClearance</DataField>
+        </Field>
+        <Field Name="UnitsCleared_ACAClearance">
+          <DataField>UnitsCleared_ACAClearance</DataField>
+        </Field>
+        <Field Name="GraduationClearedDate_ACAClearance">
+          <DataField>GraduationClearedDate_ACAClearance</DataField>
+        </Field>
+        <Field Name="GraduationClearedBy_ACAClearance">
+          <DataField>GraduationClearedBy_ACAClearance</DataField>
+        </Field>
+        <Field Name="ClearanceStatus_ACAClearance">
+          <DataField>ClearanceStatus_ACAClearance</DataField>
+        </Field>
+        <Field Name="ClearanceInitiatedBy_ACAClearance">
+          <DataField>ClearanceInitiatedBy_ACAClearance</DataField>
+        </Field>
+        <Field Name="ClearanceInitiatedDate_ACAClearance">
+          <DataField>ClearanceInitiatedDate_ACAClearance</DataField>
+        </Field>
+        <Field Name="ClearanceInitiatedTime_ACAClearance">
+          <DataField>ClearanceInitiatedTime_ACAClearance</DataField>
+        </Field>
+        <Field Name="ClearanceSemester_ACAClearance">
+          <DataField>ClearanceSemester_ACAClearance</DataField>
+        </Field>
+        <Field Name="ClearanceAcademicYear_ACAClearance">
+          <DataField>ClearanceAcademicYear_ACAClearance</DataField>
+        </Field>
+        <Field Name="IntakeCode_ACAClearance">
+          <DataField>IntakeCode_ACAClearance</DataField>
+        </Field>
+        <Field Name="ClearanceReason_ACAClearance">
+          <DataField>ClearanceReason_ACAClearance</DataField>
+        </Field>
+        <Field Name="BalanceLCY_ACAClearance">
+          <DataField>BalanceLCY_ACAClearance</DataField>
+        </Field>
+        <Field Name="BalanceLCY_ACAClearanceFormat">
+          <DataField>BalanceLCY_ACAClearanceFormat</DataField>
+        </Field>
+        <Field Name="PhoneNo_ACAClearance">
+          <DataField>PhoneNo_ACAClearance</DataField>
+        </Field>
+        <Field Name="Gender_ACAClearance">
+          <DataField>Gender_ACAClearance</DataField>
+        </Field>
+        <Field Name="ClearanceDate_ACAClearance">
+          <DataField>ClearanceDate_ACAClearance</DataField>
+        </Field>
+        <Field Name="ProgrammeDepartment_ACAClearance">
+          <DataField>ProgrammeDepartment_ACAClearance</DataField>
+        </Field>
+        <Field Name="ProgrammeName_ACAClearance">
+          <DataField>ProgrammeName_ACAClearance</DataField>
+        </Field>
+        <Field Name="PendingApprover_ACAClearance">
+          <DataField>PendingApprover_ACAClearance</DataField>
+        </Field>
+        <Field Name="ApprovalStatus_ACAClearance">
+          <DataField>ApprovalStatus_ACAClearance</DataField>
+        </Field>
+        <Field Name="Department_ACAClearance">
+          <DataField>Department_ACAClearance</DataField>
+        </Field>
+        <Field Name="Approver1">
+          <DataField>Approver1</DataField>
+        </Field>
+        <Field Name="Approver2">
+          <DataField>Approver2</DataField>
+        </Field>
+        <Field Name="approverDate1">
+          <DataField>approverDate1</DataField>
+        </Field>
+        <Field Name="approverdate2">
+          <DataField>approverdate2</DataField>
+        </Field>
+        <Field Name="Approver3">
+          <DataField>Approver3</DataField>
+        </Field>
+        <Field Name="Approverdate3">
+          <DataField>Approverdate3</DataField>
+        </Field>
+        <Field Name="Approver4">
+          <DataField>Approver4</DataField>
+        </Field>
+        <Field Name="Approverdate4">
+          <DataField>Approverdate4</DataField>
+        </Field>
+        <Field Name="Approver5">
+          <DataField>Approver5</DataField>
+        </Field>
+        <Field Name="Approverdate5">
+          <DataField>Approverdate5</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

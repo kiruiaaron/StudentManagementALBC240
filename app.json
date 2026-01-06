@@ -1,0 +1,33 @@
+{
+    "id": "7585fc38-2239-4766-96cb-e558a3c26d35",
+    "name": "StudentManagementV1",
+    "publisher": "Default Publisher",
+    "version": "1.0.0.0",
+    "brief": "",
+    "description": "",
+    "privacyStatement": "",
+    "EULA": "",
+    "help": "",
+    "url": "",
+    "logo": "",
+    "dependencies": [],
+    "screenshots": [],
+    "platform": "1.0.0.0",
+    "application": "24.0.0.0",
+    "idRanges": [
+        {
+            "from": 51523000,
+            "to": 51523999
+        }
+    ],
+    "resourceExposurePolicy": {
+        "allowDebugging": true,
+        "allowDownloadingSource": true,
+        "includeSourceInSymbolFile": true
+    },
+    "runtime": "13.0",
+    "target": "OnPrem",
+    "features": [
+        "NoImplicitWith"
+    ]
+}

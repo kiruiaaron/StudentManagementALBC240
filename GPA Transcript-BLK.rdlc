@@ -1,0 +1,170 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="CompName">
+          <DataField>CompName</DataField>
+        </Field>
+        <Field Name="CompPic">
+          <DataField>CompPic</DataField>
+        </Field>
+        <Field Name="No_Customer">
+          <DataField>No_Customer</DataField>
+        </Field>
+        <Field Name="Name_Customer">
+          <DataField>Name_Customer</DataField>
+        </Field>
+        <Field Name="RegDate">
+          <DataField>RegDate</DataField>
+        </Field>
+        <Field Name="CurrentProgramme_Customer">
+          <DataField>CurrentProgramme_Customer</DataField>
+        </Field>
+        <Field Name="Status">
+          <DataField>Status</DataField>
+        </Field>
+        <Field Name="GraduationDate">
+          <DataField>GraduationDate</DataField>
+        </Field>
+        <Field Name="ProgName">
+          <DataField>ProgName</DataField>
+        </Field>
+        <Field Name="globalmension">
+          <DataField>globalmension</DataField>
+        </Field>
+        <Field Name="Student_Status">
+          <DataField>Student_Status</DataField>
+        </Field>
+        <Field Name="ReportCaption">
+          <DataField>ReportCaption</DataField>
+        </Field>
+        <Field Name="Faculty_">
+          <DataField>Faculty_</DataField>
+        </Field>
+        <Field Name="Faculty2_">
+          <DataField>Faculty2_</DataField>
+        </Field>
+        <Field Name="UnitCode_">
+          <DataField>UnitCode_</DataField>
+        </Field>
+        <Field Name="UnitName_">
+          <DataField>UnitName_</DataField>
+        </Field>
+        <Field Name="UnitNo_">
+          <DataField>UnitNo_</DataField>
+        </Field>
+        <Field Name="UnitNo_Format">
+          <DataField>UnitNo_Format</DataField>
+        </Field>
+        <Field Name="Grade_">
+          <DataField>Grade_</DataField>
+        </Field>
+        <Field Name="Recommendation_">
+          <DataField>Recommendation_</DataField>
+        </Field>
+        <Field Name="Points_">
+          <DataField>Points_</DataField>
+        </Field>
+        <Field Name="Points_Format">
+          <DataField>Points_Format</DataField>
+        </Field>
+        <Field Name="TotalScore">
+          <DataField>TotalScore</DataField>
+        </Field>
+        <Field Name="TotalScoreFormat">
+          <DataField>TotalScoreFormat</DataField>
+        </Field>
+        <Field Name="PointsGPA">
+          <DataField>PointsGPA</DataField>
+        </Field>
+        <Field Name="PointsGPAFormat">
+          <DataField>PointsGPAFormat</DataField>
+        </Field>
+        <Field Name="AverageGPA_">
+          <DataField>AverageGPA_</DataField>
+        </Field>
+        <Field Name="AverageGPA_Format">
+          <DataField>AverageGPA_Format</DataField>
+        </Field>
+        <Field Name="GAcademicRec_">
+          <DataField>GAcademicRec_</DataField>
+        </Field>
+        <Field Name="GSemNumbering_">
+          <DataField>GSemNumbering_</DataField>
+        </Field>
+        <Field Name="GYrOption_">
+          <DataField>GYrOption_</DataField>
+        </Field>
+        <Field Name="GAcadYearDesc_">
+          <DataField>GAcadYearDesc_</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

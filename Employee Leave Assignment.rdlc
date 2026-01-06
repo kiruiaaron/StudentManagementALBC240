@@ -1,0 +1,125 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="RNo_">
+          <DataField>RNo_</DataField>
+        </Field>
+        <Field Name="EmpNo_">
+          <DataField>EmpNo_</DataField>
+        </Field>
+        <Field Name="EmpName_">
+          <DataField>EmpName_</DataField>
+        </Field>
+        <Field Name="EmpContType_">
+          <DataField>EmpContType_</DataField>
+        </Field>
+        <Field Name="Dept_">
+          <DataField>Dept_</DataField>
+        </Field>
+        <Field Name="LeaveCode_">
+          <DataField>LeaveCode_</DataField>
+        </Field>
+        <Field Name="MatDate_">
+          <DataField>MatDate_</DataField>
+        </Field>
+        <Field Name="Entiled_">
+          <DataField>Entiled_</DataField>
+        </Field>
+        <Field Name="Entiled_Format">
+          <DataField>Entiled_Format</DataField>
+        </Field>
+        <Field Name="EarntoDate_">
+          <DataField>EarntoDate_</DataField>
+        </Field>
+        <Field Name="EarntoDate_Format">
+          <DataField>EarntoDate_Format</DataField>
+        </Field>
+        <Field Name="BalBForward_">
+          <DataField>BalBForward_</DataField>
+        </Field>
+        <Field Name="BalBForward_Format">
+          <DataField>BalBForward_Format</DataField>
+        </Field>
+        <Field Name="DaysTaken_">
+          <DataField>DaysTaken_</DataField>
+        </Field>
+        <Field Name="DaysTaken_Format">
+          <DataField>DaysTaken_Format</DataField>
+        </Field>
+        <Field Name="Bal_">
+          <DataField>Bal_</DataField>
+        </Field>
+        <Field Name="Bal_Format">
+          <DataField>Bal_Format</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

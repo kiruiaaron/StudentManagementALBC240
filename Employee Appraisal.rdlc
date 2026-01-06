@@ -1,0 +1,494 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="PageGroupNo">
+          <DataField>PageGroupNo</DataField>
+        </Field>
+        <Field Name="PageCaption">
+          <DataField>PageCaption</DataField>
+        </Field>
+        <Field Name="Emp_AppraisalNo">
+          <DataField>Emp_AppraisalNo</DataField>
+        </Field>
+        <Field Name="Emp_No">
+          <DataField>Emp_No</DataField>
+        </Field>
+        <Field Name="Emp_Name">
+          <DataField>Emp_Name</DataField>
+        </Field>
+        <Field Name="App_Date">
+          <DataField>App_Date</DataField>
+        </Field>
+        <Field Name="DepartmentCode">
+          <DataField>DepartmentCode</DataField>
+        </Field>
+        <Field Name="App_Period">
+          <DataField>App_Period</DataField>
+        </Field>
+        <Field Name="Period_Description">
+          <DataField>Period_Description</DataField>
+        </Field>
+        <Field Name="Appraisal_Date">
+          <DataField>Appraisal_Date</DataField>
+        </Field>
+        <Field Name="AppraiseeName_">
+          <DataField>AppraiseeName_</DataField>
+        </Field>
+        <Field Name="SupervisorName_">
+          <DataField>SupervisorName_</DataField>
+        </Field>
+        <Field Name="Signature_">
+          <DataField>Signature_</DataField>
+        </Field>
+        <Field Name="SignatureAppaiser_">
+          <DataField>SignatureAppaiser_</DataField>
+        </Field>
+        <Field Name="SignatureDean_">
+          <DataField>SignatureDean_</DataField>
+        </Field>
+        <Field Name="SignatureDVC_">
+          <DataField>SignatureDVC_</DataField>
+        </Field>
+        <Field Name="SignatureVC_">
+          <DataField>SignatureVC_</DataField>
+        </Field>
+        <Field Name="SignatureHRD_">
+          <DataField>SignatureHRD_</DataField>
+        </Field>
+        <Field Name="Part3">
+          <DataField>Part3</DataField>
+        </Field>
+        <Field Name="Part3a">
+          <DataField>Part3a</DataField>
+        </Field>
+        <Field Name="FuturePlans">
+          <DataField>FuturePlans</DataField>
+        </Field>
+        <Field Name="OverallRecom">
+          <DataField>OverallRecom</DataField>
+        </Field>
+        <Field Name="DeansComment">
+          <DataField>DeansComment</DataField>
+        </Field>
+        <Field Name="DVCComment">
+          <DataField>DVCComment</DataField>
+        </Field>
+        <Field Name="VCComment">
+          <DataField>VCComment</DataField>
+        </Field>
+        <Field Name="HRDComment">
+          <DataField>HRDComment</DataField>
+        </Field>
+        <Field Name="FacultyActivity">
+          <DataField>FacultyActivity</DataField>
+        </Field>
+        <Field Name="SummaryProf">
+          <DataField>SummaryProf</DataField>
+        </Field>
+        <Field Name="Instru">
+          <DataField>Instru</DataField>
+        </Field>
+        <Field Name="Research">
+          <DataField>Research</DataField>
+        </Field>
+        <Field Name="ProfDev">
+          <DataField>ProfDev</DataField>
+        </Field>
+        <Field Name="AdminDuties">
+          <DataField>AdminDuties</DataField>
+        </Field>
+        <Field Name="UniService_">
+          <DataField>UniService_</DataField>
+        </Field>
+        <Field Name="CSR_">
+          <DataField>CSR_</DataField>
+        </Field>
+        <Field Name="FacultyExtra_">
+          <DataField>FacultyExtra_</DataField>
+        </Field>
+        <Field Name="SupComments_">
+          <DataField>SupComments_</DataField>
+        </Field>
+        <Field Name="PerformanceGoals_">
+          <DataField>PerformanceGoals_</DataField>
+        </Field>
+        <Field Name="PerformanceGoals_Format">
+          <DataField>PerformanceGoals_Format</DataField>
+        </Field>
+        <Field Name="Emp_WeightedScore">
+          <DataField>Emp_WeightedScore</DataField>
+        </Field>
+        <Field Name="Emp_WeightedScoreFormat">
+          <DataField>Emp_WeightedScoreFormat</DataField>
+        </Field>
+        <Field Name="EmpRating_">
+          <DataField>EmpRating_</DataField>
+        </Field>
+        <Field Name="EmpRating_Format">
+          <DataField>EmpRating_Format</DataField>
+        </Field>
+        <Field Name="SupervisorAverage_">
+          <DataField>SupervisorAverage_</DataField>
+        </Field>
+        <Field Name="SupervisorAverage_Format">
+          <DataField>SupervisorAverage_Format</DataField>
+        </Field>
+        <Field Name="DeptObject">
+          <DataField>DeptObject</DataField>
+        </Field>
+        <Field Name="DeptObjectiveWeight">
+          <DataField>DeptObjectiveWeight</DataField>
+        </Field>
+        <Field Name="DeptObjectiveWeightFormat">
+          <DataField>DeptObjectiveWeightFormat</DataField>
+        </Field>
+        <Field Name="Part1">
+          <DataField>Part1</DataField>
+        </Field>
+        <Field Name="SectionA">
+          <DataField>SectionA</DataField>
+        </Field>
+        <Field Name="SectionB">
+          <DataField>SectionB</DataField>
+        </Field>
+        <Field Name="SectionB1">
+          <DataField>SectionB1</DataField>
+        </Field>
+        <Field Name="Part2">
+          <DataField>Part2</DataField>
+        </Field>
+        <Field Name="Section2A">
+          <DataField>Section2A</DataField>
+        </Field>
+        <Field Name="Section2B">
+          <DataField>Section2B</DataField>
+        </Field>
+        <Field Name="SectionD">
+          <DataField>SectionD</DataField>
+        </Field>
+        <Field Name="Appraisal_Heading_Type">
+          <DataField>Appraisal_Heading_Type</DataField>
+        </Field>
+        <Field Name="Appraisal_Goal">
+          <DataField>Appraisal_Goal</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Target">
+          <DataField>Appraisal_Perfomance_Target</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Resource">
+          <DataField>Appraisal_Perfomance_Resource</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Weight">
+          <DataField>Appraisal_Perfomance_Weight</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_WeightFormat">
+          <DataField>Appraisal_Perfomance_WeightFormat</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Actual">
+          <DataField>Appraisal_Perfomance_Actual</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Self">
+          <DataField>Appraisal_Perfomance_Self</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_SelfFormat">
+          <DataField>Appraisal_Perfomance_SelfFormat</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Supervisor">
+          <DataField>Appraisal_Perfomance_Supervisor</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_SupervisorFormat">
+          <DataField>Appraisal_Perfomance_SupervisorFormat</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Rating">
+          <DataField>Appraisal_Perfomance_Rating</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_RatingFormat">
+          <DataField>Appraisal_Perfomance_RatingFormat</DataField>
+        </Field>
+        <Field Name="Appraisee">
+          <DataField>Appraisee</DataField>
+        </Field>
+        <Field Name="Supervisor">
+          <DataField>Supervisor</DataField>
+        </Field>
+        <Field Name="Appraisal_Heading_Type1">
+          <DataField>Appraisal_Heading_Type1</DataField>
+        </Field>
+        <Field Name="HesabuProfGoals1_">
+          <DataField>HesabuProfGoals1_</DataField>
+        </Field>
+        <Field Name="Appraisal_Goal__Proffesional">
+          <DataField>Appraisal_Goal__Proffesional</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Target__Proffesional">
+          <DataField>Appraisal_Perfomance_Target__Proffesional</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Resource__Proffesional">
+          <DataField>Appraisal_Perfomance_Resource__Proffesional</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Weight__Proffesional">
+          <DataField>Appraisal_Perfomance_Weight__Proffesional</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Weight__ProffesionalFormat">
+          <DataField>Appraisal_Perfomance_Weight__ProffesionalFormat</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Actual__Proffesional">
+          <DataField>Appraisal_Perfomance_Actual__Proffesional</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Self__Proffesional">
+          <DataField>Appraisal_Perfomance_Self__Proffesional</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Self__ProffesionalFormat">
+          <DataField>Appraisal_Perfomance_Self__ProffesionalFormat</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Supervisor__Proffesional">
+          <DataField>Appraisal_Perfomance_Supervisor__Proffesional</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Supervisor__ProffesionalFormat">
+          <DataField>Appraisal_Perfomance_Supervisor__ProffesionalFormat</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Rating__Proffesional">
+          <DataField>Appraisal_Perfomance_Rating__Proffesional</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Rating__ProffesionalFormat">
+          <DataField>Appraisal_Perfomance_Rating__ProffesionalFormat</DataField>
+        </Field>
+        <Field Name="AppQualitative_Description">
+          <DataField>AppQualitative_Description</DataField>
+        </Field>
+        <Field Name="AppQualitative_Review">
+          <DataField>AppQualitative_Review</DataField>
+        </Field>
+        <Field Name="AppQualitative_AppraiseeComment">
+          <DataField>AppQualitative_AppraiseeComment</DataField>
+        </Field>
+        <Field Name="AppQualitative_AppraisersComment">
+          <DataField>AppQualitative_AppraisersComment</DataField>
+        </Field>
+        <Field Name="AppQualitative_SupevisorRating">
+          <DataField>AppQualitative_SupevisorRating</DataField>
+        </Field>
+        <Field Name="AppQualitative_SupevisorRatingFormat">
+          <DataField>AppQualitative_SupevisorRatingFormat</DataField>
+        </Field>
+        <Field Name="AnnualActivity_Description">
+          <DataField>AnnualActivity_Description</DataField>
+        </Field>
+        <Field Name="AnnualPersonal_Plan">
+          <DataField>AnnualPersonal_Plan</DataField>
+        </Field>
+        <Field Name="AnnualPersonal_Remarks">
+          <DataField>AnnualPersonal_Remarks</DataField>
+        </Field>
+        <Field Name="Hesabu3_">
+          <DataField>Hesabu3_</DataField>
+        </Field>
+        <Field Name="FuturePerformance_">
+          <DataField>FuturePerformance_</DataField>
+        </Field>
+        <Field Name="PersonalAction_">
+          <DataField>PersonalAction_</DataField>
+        </Field>
+        <Field Name="TimeLine_">
+          <DataField>TimeLine_</DataField>
+        </Field>
+        <Field Name="Appraisal_Recommendation_Supervisor">
+          <DataField>Appraisal_Recommendation_Supervisor</DataField>
+        </Field>
+        <Field Name="Appraisal_Appraisers_Comments">
+          <DataField>Appraisal_Appraisers_Comments</DataField>
+        </Field>
+        <Field Name="Dept_Goal">
+          <DataField>Dept_Goal</DataField>
+        </Field>
+        <Field Name="Performance_Indi">
+          <DataField>Performance_Indi</DataField>
+        </Field>
+        <Field Name="Department_Weight">
+          <DataField>Department_Weight</DataField>
+        </Field>
+        <Field Name="Department_WeightFormat">
+          <DataField>Department_WeightFormat</DataField>
+        </Field>
+        <Field Name="UnitOfMeasure">
+          <DataField>UnitOfMeasure</DataField>
+        </Field>
+        <Field Name="Department_Target">
+          <DataField>Department_Target</DataField>
+        </Field>
+        <Field Name="Dept_PerformanceScore">
+          <DataField>Dept_PerformanceScore</DataField>
+        </Field>
+        <Field Name="Dept_PerformanceScoreFormat">
+          <DataField>Dept_PerformanceScoreFormat</DataField>
+        </Field>
+        <Field Name="Dept_Target">
+          <DataField>Dept_Target</DataField>
+        </Field>
+        <Field Name="Dept_YTD_Target">
+          <DataField>Dept_YTD_Target</DataField>
+        </Field>
+        <Field Name="Dept_YTD_TargetFormat">
+          <DataField>Dept_YTD_TargetFormat</DataField>
+        </Field>
+        <Field Name="Dept_Period_Performance">
+          <DataField>Dept_Period_Performance</DataField>
+        </Field>
+        <Field Name="Dept_Period_PerformanceFormat">
+          <DataField>Dept_Period_PerformanceFormat</DataField>
+        </Field>
+        <Field Name="Dept_Cumm_Performance">
+          <DataField>Dept_Cumm_Performance</DataField>
+        </Field>
+        <Field Name="Dept_Cumm_PerformanceFormat">
+          <DataField>Dept_Cumm_PerformanceFormat</DataField>
+        </Field>
+        <Field Name="QuarterVar">
+          <DataField>QuarterVar</DataField>
+        </Field>
+        <Field Name="QuarterVarFormat">
+          <DataField>QuarterVarFormat</DataField>
+        </Field>
+        <Field Name="YTDVar">
+          <DataField>YTDVar</DataField>
+        </Field>
+        <Field Name="YTDVarFormat">
+          <DataField>YTDVarFormat</DataField>
+        </Field>
+        <Field Name="Dept_WeightScore">
+          <DataField>Dept_WeightScore</DataField>
+        </Field>
+        <Field Name="Dept_WeightScoreFormat">
+          <DataField>Dept_WeightScoreFormat</DataField>
+        </Field>
+        <Field Name="Hesabu_">
+          <DataField>Hesabu_</DataField>
+        </Field>
+        <Field Name="Dept_WeightedScore">
+          <DataField>Dept_WeightedScore</DataField>
+        </Field>
+        <Field Name="Dept_WeightedScoreFormat">
+          <DataField>Dept_WeightedScoreFormat</DataField>
+        </Field>
+        <Field Name="DeptGoal_">
+          <DataField>DeptGoal_</DataField>
+        </Field>
+        <Field Name="Initiative_">
+          <DataField>Initiative_</DataField>
+        </Field>
+        <Field Name="WeightInit_">
+          <DataField>WeightInit_</DataField>
+        </Field>
+        <Field Name="WeightInit_Format">
+          <DataField>WeightInit_Format</DataField>
+        </Field>
+        <Field Name="PeriodPerf_">
+          <DataField>PeriodPerf_</DataField>
+        </Field>
+        <Field Name="PeriodPerf_Format">
+          <DataField>PeriodPerf_Format</DataField>
+        </Field>
+        <Field Name="PerfScore_">
+          <DataField>PerfScore_</DataField>
+        </Field>
+        <Field Name="PerfScore_Format">
+          <DataField>PerfScore_Format</DataField>
+        </Field>
+        <Field Name="WeightedScore_">
+          <DataField>WeightedScore_</DataField>
+        </Field>
+        <Field Name="WeightedScore_Format">
+          <DataField>WeightedScore_Format</DataField>
+        </Field>
+        <Field Name="Hesabu4_">
+          <DataField>Hesabu4_</DataField>
+        </Field>
+        <Field Name="AppraisalApprovalHODComm_UserID">
+          <DataField>AppraisalApprovalHODComm_UserID</DataField>
+        </Field>
+        <Field Name="AppraisalApprovalHODComm_Comments">
+          <DataField>AppraisalApprovalHODComm_Comments</DataField>
+        </Field>
+        <Field Name="AppraisalApprovalHODComm_Date">
+          <DataField>AppraisalApprovalHODComm_Date</DataField>
+        </Field>
+        <Field Name="HODName_">
+          <DataField>HODName_</DataField>
+        </Field>
+        <Field Name="HODTitle_">
+          <DataField>HODTitle_</DataField>
+        </Field>
+        <Field Name="HODRowNo_">
+          <DataField>HODRowNo_</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

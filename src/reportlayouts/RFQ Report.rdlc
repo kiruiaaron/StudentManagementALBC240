@@ -1,0 +1,2148 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <ReportItems>
+          <Tablix Name="Tablix1">
+            <TablixBody>
+              <TablixColumns>
+                <TablixColumn>
+                  <Width>0.4915in</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>3.52017in</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>0.75167in</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>1.17667in</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>1.17667in</Width>
+                </TablixColumn>
+              </TablixColumns>
+              <TablixRows>
+                <TablixRow>
+                  <Height>0.25in</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox2">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox2</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox1">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Description</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox1</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox3">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Quantity</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox3</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox5">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>UoM</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox5</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox7">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Amount</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox7</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                        <rd:Selected>true</rd:Selected>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.25in</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox4">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!serialno_.Value</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox4</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Description_RFQLines">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Description_RFQLines.Value</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Description_RFQLines</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Quantity_RFQLines">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Quantity_RFQLines.Value</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Quantity_RFQLines</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="UnitofMeasure_RFQLines">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!UnitofMeasure_RFQLines.Value</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>UnitofMeasure_RFQLines</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Amount_RFQLines">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Amount_RFQLines.Value</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Amount_RFQLines</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+              </TablixRows>
+            </TablixBody>
+            <TablixColumnHierarchy>
+              <TablixMembers>
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+              </TablixMembers>
+            </TablixColumnHierarchy>
+            <TablixRowHierarchy>
+              <TablixMembers>
+                <TablixMember>
+                  <KeepWithGroup>After</KeepWithGroup>
+                </TablixMember>
+                <TablixMember>
+                  <Group Name="Details" />
+                </TablixMember>
+              </TablixMembers>
+            </TablixRowHierarchy>
+            <DataSetName>DataSet_Result</DataSetName>
+            <Top>0.975in</Top>
+            <Height>0.5in</Height>
+            <Width>7.11666in</Width>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+            </Style>
+          </Tablix>
+          <Tablix Name="Tablix2">
+            <TablixBody>
+              <TablixColumns>
+                <TablixColumn>
+                  <Width>3.06092cm</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>8.89358cm</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>3.06092cm</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>3.06092cm</Width>
+                </TablixColumn>
+              </TablixColumns>
+              <TablixRows>
+                <TablixRow>
+                  <Height>0.6cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox13">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>RFQ No.</Value>
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox13</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>None</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="No_RFQHeader">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!No_RFQHeader.Value</Value>
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>No_RFQHeader</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>None</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox17">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Closing Date</Value>
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox17</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>None</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="ExpectedClosingDate_RFQHeader">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!ExpectedClosingDate_RFQHeader.Value</Value>
+                                  <Style>
+                                    <Format>dd/MM/yyy</Format>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>ExpectedClosingDate_RFQHeader</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>None</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.6cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox19">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Description</Value>
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox19</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>None</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="PostingDescription_RFQHeader">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!PostingDescription_RFQHeader.Value</Value>
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>PostingDescription_RFQHeader</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>None</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox21">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox21</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>None</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox26">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value />
+                                  <Style />
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox26</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>None</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+              </TablixRows>
+            </TablixBody>
+            <TablixColumnHierarchy>
+              <TablixMembers>
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+              </TablixMembers>
+            </TablixColumnHierarchy>
+            <TablixRowHierarchy>
+              <TablixMembers>
+                <TablixMember />
+                <TablixMember />
+              </TablixMembers>
+            </TablixRowHierarchy>
+            <DataSetName>DataSet_Result</DataSetName>
+            <Top>0.34431cm</Top>
+            <Left>0cm</Left>
+            <Height>1.2cm</Height>
+            <Width>18.07633cm</Width>
+            <ZIndex>1</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+            </Style>
+          </Tablix>
+        </ReportItems>
+        <Height>4.7625cm</Height>
+        <Style />
+      </Body>
+      <Width>18.07633cm</Width>
+      <Page>
+        <PageHeader>
+          <Height>3.35139cm</Height>
+          <PrintOnFirstPage>true</PrintOnFirstPage>
+          <PrintOnLastPage>true</PrintOnLastPage>
+          <ReportItems>
+            <Image Name="Image2">
+              <Source>Database</Source>
+              <Value>=First(Fields!CompanyInfo_Picture.Value, "DataSet_Result")</Value>
+              <MIMEType>image/bmp</MIMEType>
+              <Sizing>FitProportional</Sizing>
+              <Top>0.38805cm</Top>
+              <Left>6.61107cm</Left>
+              <Height>2.43417cm</Height>
+              <Width>3.12137cm</Width>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+              </Style>
+            </Image>
+            <Textbox Name="CmpnyAddrs6">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=First(Fields!CompanyInfoFaxNo.Value, "DataSet_Result")</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>2.78695cm</Top>
+              <Left>12.83485cm</Left>
+              <Height>11pt</Height>
+              <Width>5.24148cm</Width>
+              <ZIndex>1</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="CmpnyAddrs5">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=First(Fields!CompanyInfoPhoneNo.Value, "DataSet_Result")</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>2.43417cm</Top>
+              <Left>12.83485cm</Left>
+              <Height>11pt</Height>
+              <Width>5.24148cm</Width>
+              <ZIndex>2</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="CmpnyAddrs4">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=First(Fields!CompanyAddr4.Value, "DataSet_Result")</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>2.0814cm</Top>
+              <Left>12.83485cm</Left>
+              <Height>11pt</Height>
+              <Width>5.24148cm</Width>
+              <ZIndex>3</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="CmpnyAddrs3">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=First(Fields!CompanyAddr3.Value, "DataSet_Result")</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>1.72862cm</Top>
+              <Left>12.83485cm</Left>
+              <Height>11pt</Height>
+              <Width>5.24148cm</Width>
+              <ZIndex>4</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="CmpnyAddrs2">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=First(Fields!CompanyAddr2.Value, "DataSet_Result")</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>1.37584cm</Top>
+              <Left>12.83485cm</Left>
+              <Height>11pt</Height>
+              <Width>5.24148cm</Width>
+              <ZIndex>5</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="CmpnyAddr1">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=First(Fields!CompanyAddr1.Value, "DataSet_Result")</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>1.02306cm</Top>
+              <Left>12.83485cm</Left>
+              <Height>11pt</Height>
+              <Width>5.24148cm</Width>
+              <ZIndex>6</ZIndex>
+              <Style>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+          </ReportItems>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+          </Style>
+        </PageHeader>
+        <PageHeight>29.7cm</PageHeight>
+        <PageWidth>21cm</PageWidth>
+        <LeftMargin>4cm</LeftMargin>
+        <RightMargin>1cm</RightMargin>
+        <TopMargin>0cm</TopMargin>
+        <BottomMargin>0cm</BottomMargin>
+        <ColumnSpacing>1.27cm</ColumnSpacing>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Cm</rd:ReportUnitType>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="CompanyAddr1">
+          <DataField>CompanyAddr1</DataField>
+        </Field>
+        <Field Name="CompanyAddr2">
+          <DataField>CompanyAddr2</DataField>
+        </Field>
+        <Field Name="CompanyAddr3">
+          <DataField>CompanyAddr3</DataField>
+        </Field>
+        <Field Name="CompanyAddr4">
+          <DataField>CompanyAddr4</DataField>
+        </Field>
+        <Field Name="CompanyInfoPhoneNo">
+          <DataField>CompanyInfoPhoneNo</DataField>
+        </Field>
+        <Field Name="CompanyInfoFaxNo">
+          <DataField>CompanyInfoFaxNo</DataField>
+        </Field>
+        <Field Name="CompanyInfo_Picture">
+          <DataField>CompanyInfo_Picture</DataField>
+        </Field>
+        <Field Name="DocumentType_RFQHeader">
+          <DataField>DocumentType_RFQHeader</DataField>
+        </Field>
+        <Field Name="No_RFQHeader">
+          <DataField>No_RFQHeader</DataField>
+        </Field>
+        <Field Name="YourReference_RFQHeader">
+          <DataField>YourReference_RFQHeader</DataField>
+        </Field>
+        <Field Name="ShiptoCode_RFQHeader">
+          <DataField>ShiptoCode_RFQHeader</DataField>
+        </Field>
+        <Field Name="ShiptoName_RFQHeader">
+          <DataField>ShiptoName_RFQHeader</DataField>
+        </Field>
+        <Field Name="ShiptoName2_RFQHeader">
+          <DataField>ShiptoName2_RFQHeader</DataField>
+        </Field>
+        <Field Name="ShiptoAddress_RFQHeader">
+          <DataField>ShiptoAddress_RFQHeader</DataField>
+        </Field>
+        <Field Name="ShiptoAddress2_RFQHeader">
+          <DataField>ShiptoAddress2_RFQHeader</DataField>
+        </Field>
+        <Field Name="ShiptoCity_RFQHeader">
+          <DataField>ShiptoCity_RFQHeader</DataField>
+        </Field>
+        <Field Name="ShiptoContact_RFQHeader">
+          <DataField>ShiptoContact_RFQHeader</DataField>
+        </Field>
+        <Field Name="ExpectedOpeningDate_RFQHeader">
+          <DataField>ExpectedOpeningDate_RFQHeader</DataField>
+        </Field>
+        <Field Name="PostingDate_RFQHeader">
+          <DataField>PostingDate_RFQHeader</DataField>
+        </Field>
+        <Field Name="ExpectedClosingDate_RFQHeader">
+          <DataField>ExpectedClosingDate_RFQHeader</DataField>
+        </Field>
+        <Field Name="PostingDescription_RFQHeader">
+          <DataField>PostingDescription_RFQHeader</DataField>
+        </Field>
+        <Field Name="PaymentTermsCode_RFQHeader">
+          <DataField>PaymentTermsCode_RFQHeader</DataField>
+        </Field>
+        <Field Name="DueDate_RFQHeader">
+          <DataField>DueDate_RFQHeader</DataField>
+        </Field>
+        <Field Name="PaymentDiscount_RFQHeader">
+          <DataField>PaymentDiscount_RFQHeader</DataField>
+        </Field>
+        <Field Name="PaymentDiscount_RFQHeaderFormat">
+          <DataField>PaymentDiscount_RFQHeaderFormat</DataField>
+        </Field>
+        <Field Name="PmtDiscountDate_RFQHeader">
+          <DataField>PmtDiscountDate_RFQHeader</DataField>
+        </Field>
+        <Field Name="ShipmentMethodCode_RFQHeader">
+          <DataField>ShipmentMethodCode_RFQHeader</DataField>
+        </Field>
+        <Field Name="LocationCode_RFQHeader">
+          <DataField>LocationCode_RFQHeader</DataField>
+        </Field>
+        <Field Name="ShortcutDimension1Code_RFQHeader">
+          <DataField>ShortcutDimension1Code_RFQHeader</DataField>
+        </Field>
+        <Field Name="ShortcutDimension2Code_RFQHeader">
+          <DataField>ShortcutDimension2Code_RFQHeader</DataField>
+        </Field>
+        <Field Name="VendorPostingGroup_RFQHeader">
+          <DataField>VendorPostingGroup_RFQHeader</DataField>
+        </Field>
+        <Field Name="CurrencyCode_RFQHeader">
+          <DataField>CurrencyCode_RFQHeader</DataField>
+        </Field>
+        <Field Name="CurrencyFactor_RFQHeader">
+          <DataField>CurrencyFactor_RFQHeader</DataField>
+        </Field>
+        <Field Name="CurrencyFactor_RFQHeaderFormat">
+          <DataField>CurrencyFactor_RFQHeaderFormat</DataField>
+        </Field>
+        <Field Name="PricesIncludingVAT_RFQHeader">
+          <DataField>PricesIncludingVAT_RFQHeader</DataField>
+        </Field>
+        <Field Name="InvoiceDiscCode_RFQHeader">
+          <DataField>InvoiceDiscCode_RFQHeader</DataField>
+        </Field>
+        <Field Name="LanguageCode_RFQHeader">
+          <DataField>LanguageCode_RFQHeader</DataField>
+        </Field>
+        <Field Name="PurchaserCode_RFQHeader">
+          <DataField>PurchaserCode_RFQHeader</DataField>
+        </Field>
+        <Field Name="OrderClass_RFQHeader">
+          <DataField>OrderClass_RFQHeader</DataField>
+        </Field>
+        <Field Name="Comment_RFQHeader">
+          <DataField>Comment_RFQHeader</DataField>
+        </Field>
+        <Field Name="NoPrinted_RFQHeader">
+          <DataField>NoPrinted_RFQHeader</DataField>
+        </Field>
+        <Field Name="OnHold_RFQHeader">
+          <DataField>OnHold_RFQHeader</DataField>
+        </Field>
+        <Field Name="AppliestoDocType_RFQHeader">
+          <DataField>AppliestoDocType_RFQHeader</DataField>
+        </Field>
+        <Field Name="AppliestoDocNo_RFQHeader">
+          <DataField>AppliestoDocNo_RFQHeader</DataField>
+        </Field>
+        <Field Name="BalAccountNo_RFQHeader">
+          <DataField>BalAccountNo_RFQHeader</DataField>
+        </Field>
+        <Field Name="Receive_RFQHeader">
+          <DataField>Receive_RFQHeader</DataField>
+        </Field>
+        <Field Name="Invoice_RFQHeader">
+          <DataField>Invoice_RFQHeader</DataField>
+        </Field>
+        <Field Name="Amount_RFQHeader">
+          <DataField>Amount_RFQHeader</DataField>
+        </Field>
+        <Field Name="Amount_RFQHeaderFormat">
+          <DataField>Amount_RFQHeaderFormat</DataField>
+        </Field>
+        <Field Name="AmountIncludingVAT_RFQHeader">
+          <DataField>AmountIncludingVAT_RFQHeader</DataField>
+        </Field>
+        <Field Name="AmountIncludingVAT_RFQHeaderFormat">
+          <DataField>AmountIncludingVAT_RFQHeaderFormat</DataField>
+        </Field>
+        <Field Name="ReceivingNo_RFQHeader">
+          <DataField>ReceivingNo_RFQHeader</DataField>
+        </Field>
+        <Field Name="PostingNo_RFQHeader">
+          <DataField>PostingNo_RFQHeader</DataField>
+        </Field>
+        <Field Name="LastReceivingNo_RFQHeader">
+          <DataField>LastReceivingNo_RFQHeader</DataField>
+        </Field>
+        <Field Name="LastPostingNo_RFQHeader">
+          <DataField>LastPostingNo_RFQHeader</DataField>
+        </Field>
+        <Field Name="ReasonCode_RFQHeader">
+          <DataField>ReasonCode_RFQHeader</DataField>
+        </Field>
+        <Field Name="GenBusPostingGroup_RFQHeader">
+          <DataField>GenBusPostingGroup_RFQHeader</DataField>
+        </Field>
+        <Field Name="TransactionType_RFQHeader">
+          <DataField>TransactionType_RFQHeader</DataField>
+        </Field>
+        <Field Name="TransportMethod_RFQHeader">
+          <DataField>TransportMethod_RFQHeader</DataField>
+        </Field>
+        <Field Name="VATCountryRegionCode_RFQHeader">
+          <DataField>VATCountryRegionCode_RFQHeader</DataField>
+        </Field>
+        <Field Name="ShiptoPostCode_RFQHeader">
+          <DataField>ShiptoPostCode_RFQHeader</DataField>
+        </Field>
+        <Field Name="ShiptoCounty_RFQHeader">
+          <DataField>ShiptoCounty_RFQHeader</DataField>
+        </Field>
+        <Field Name="ShiptoCountryRegionCode_RFQHeader">
+          <DataField>ShiptoCountryRegionCode_RFQHeader</DataField>
+        </Field>
+        <Field Name="BalAccountType_RFQHeader">
+          <DataField>BalAccountType_RFQHeader</DataField>
+        </Field>
+        <Field Name="OrderAddressCode_RFQHeader">
+          <DataField>OrderAddressCode_RFQHeader</DataField>
+        </Field>
+        <Field Name="EntryPoint_RFQHeader">
+          <DataField>EntryPoint_RFQHeader</DataField>
+        </Field>
+        <Field Name="Correction_RFQHeader">
+          <DataField>Correction_RFQHeader</DataField>
+        </Field>
+        <Field Name="DocumentDate_RFQHeader">
+          <DataField>DocumentDate_RFQHeader</DataField>
+        </Field>
+        <Field Name="Area_RFQHeader">
+          <DataField>Area_RFQHeader</DataField>
+        </Field>
+        <Field Name="TransactionSpecification_RFQHeader">
+          <DataField>TransactionSpecification_RFQHeader</DataField>
+        </Field>
+        <Field Name="PaymentMethodCode_RFQHeader">
+          <DataField>PaymentMethodCode_RFQHeader</DataField>
+        </Field>
+        <Field Name="NoSeries_RFQHeader">
+          <DataField>NoSeries_RFQHeader</DataField>
+        </Field>
+        <Field Name="PostingNoSeries_RFQHeader">
+          <DataField>PostingNoSeries_RFQHeader</DataField>
+        </Field>
+        <Field Name="ReceivingNoSeries_RFQHeader">
+          <DataField>ReceivingNoSeries_RFQHeader</DataField>
+        </Field>
+        <Field Name="TaxAreaCode_RFQHeader">
+          <DataField>TaxAreaCode_RFQHeader</DataField>
+        </Field>
+        <Field Name="TaxLiable_RFQHeader">
+          <DataField>TaxLiable_RFQHeader</DataField>
+        </Field>
+        <Field Name="VATBusPostingGroup_RFQHeader">
+          <DataField>VATBusPostingGroup_RFQHeader</DataField>
+        </Field>
+        <Field Name="AppliestoID_RFQHeader">
+          <DataField>AppliestoID_RFQHeader</DataField>
+        </Field>
+        <Field Name="VATBaseDiscount_RFQHeader">
+          <DataField>VATBaseDiscount_RFQHeader</DataField>
+        </Field>
+        <Field Name="VATBaseDiscount_RFQHeaderFormat">
+          <DataField>VATBaseDiscount_RFQHeaderFormat</DataField>
+        </Field>
+        <Field Name="Status_RFQHeader">
+          <DataField>Status_RFQHeader</DataField>
+        </Field>
+        <Field Name="InvoiceDiscountCalculation_RFQHeader">
+          <DataField>InvoiceDiscountCalculation_RFQHeader</DataField>
+        </Field>
+        <Field Name="InvoiceDiscountValue_RFQHeader">
+          <DataField>InvoiceDiscountValue_RFQHeader</DataField>
+        </Field>
+        <Field Name="InvoiceDiscountValue_RFQHeaderFormat">
+          <DataField>InvoiceDiscountValue_RFQHeaderFormat</DataField>
+        </Field>
+        <Field Name="SendICDocument_RFQHeader">
+          <DataField>SendICDocument_RFQHeader</DataField>
+        </Field>
+        <Field Name="ICStatus_RFQHeader">
+          <DataField>ICStatus_RFQHeader</DataField>
+        </Field>
+        <Field Name="BuyfromICPartnerCode_RFQHeader">
+          <DataField>BuyfromICPartnerCode_RFQHeader</DataField>
+        </Field>
+        <Field Name="PaytoICPartnerCode_RFQHeader">
+          <DataField>PaytoICPartnerCode_RFQHeader</DataField>
+        </Field>
+        <Field Name="ICDirection_RFQHeader">
+          <DataField>ICDirection_RFQHeader</DataField>
+        </Field>
+        <Field Name="QuoteNo_RFQHeader">
+          <DataField>QuoteNo_RFQHeader</DataField>
+        </Field>
+        <Field Name="NoofArchivedVersions_RFQHeader">
+          <DataField>NoofArchivedVersions_RFQHeader</DataField>
+        </Field>
+        <Field Name="DocNoOccurrence_RFQHeader">
+          <DataField>DocNoOccurrence_RFQHeader</DataField>
+        </Field>
+        <Field Name="CampaignNo_RFQHeader">
+          <DataField>CampaignNo_RFQHeader</DataField>
+        </Field>
+        <Field Name="BuyfromContactNo_RFQHeader">
+          <DataField>BuyfromContactNo_RFQHeader</DataField>
+        </Field>
+        <Field Name="PaytoContactNo_RFQHeader">
+          <DataField>PaytoContactNo_RFQHeader</DataField>
+        </Field>
+        <Field Name="ResponsibilityCenter_RFQHeader">
+          <DataField>ResponsibilityCenter_RFQHeader</DataField>
+        </Field>
+        <Field Name="CompletelyReceived_RFQHeader">
+          <DataField>CompletelyReceived_RFQHeader</DataField>
+        </Field>
+        <Field Name="PostingfromWhseRef_RFQHeader">
+          <DataField>PostingfromWhseRef_RFQHeader</DataField>
+        </Field>
+        <Field Name="LocationFilter_RFQHeader">
+          <DataField>LocationFilter_RFQHeader</DataField>
+        </Field>
+        <Field Name="RequestedReceiptDate_RFQHeader">
+          <DataField>RequestedReceiptDate_RFQHeader</DataField>
+        </Field>
+        <Field Name="PromisedReceiptDate_RFQHeader">
+          <DataField>PromisedReceiptDate_RFQHeader</DataField>
+        </Field>
+        <Field Name="LeadTimeCalculation_RFQHeader">
+          <DataField>LeadTimeCalculation_RFQHeader</DataField>
+        </Field>
+        <Field Name="InboundWhseHandlingTime_RFQHeader">
+          <DataField>InboundWhseHandlingTime_RFQHeader</DataField>
+        </Field>
+        <Field Name="DateFilter_RFQHeader">
+          <DataField>DateFilter_RFQHeader</DataField>
+        </Field>
+        <Field Name="ReturnShipmentNo_RFQHeader">
+          <DataField>ReturnShipmentNo_RFQHeader</DataField>
+        </Field>
+        <Field Name="ReturnShipmentNoSeries_RFQHeader">
+          <DataField>ReturnShipmentNoSeries_RFQHeader</DataField>
+        </Field>
+        <Field Name="Ship_RFQHeader">
+          <DataField>Ship_RFQHeader</DataField>
+        </Field>
+        <Field Name="LastReturnShipmentNo_RFQHeader">
+          <DataField>LastReturnShipmentNo_RFQHeader</DataField>
+        </Field>
+        <Field Name="AssignedUserID_RFQHeader">
+          <DataField>AssignedUserID_RFQHeader</DataField>
+        </Field>
+        <Field Name="Copied_RFQHeader">
+          <DataField>Copied_RFQHeader</DataField>
+        </Field>
+        <Field Name="DebitNote_RFQHeader">
+          <DataField>DebitNote_RFQHeader</DataField>
+        </Field>
+        <Field Name="Quotation_RFQHeader">
+          <DataField>Quotation_RFQHeader</DataField>
+        </Field>
+        <Field Name="Cancelled_RFQHeader">
+          <DataField>Cancelled_RFQHeader</DataField>
+        </Field>
+        <Field Name="CancelledBy_RFQHeader">
+          <DataField>CancelledBy_RFQHeader</DataField>
+        </Field>
+        <Field Name="CancelledDate_RFQHeader">
+          <DataField>CancelledDate_RFQHeader</DataField>
+        </Field>
+        <Field Name="DocApprovalType_RFQHeader">
+          <DataField>DocApprovalType_RFQHeader</DataField>
+        </Field>
+        <Field Name="ProcurementTypeCode_RFQHeader">
+          <DataField>ProcurementTypeCode_RFQHeader</DataField>
+        </Field>
+        <Field Name="CreatedBy_RFQHeader">
+          <DataField>CreatedBy_RFQHeader</DataField>
+        </Field>
+        <Field Name="DateReceived_RFQHeader">
+          <DataField>DateReceived_RFQHeader</DataField>
+        </Field>
+        <Field Name="TimeReceived_RFQHeader">
+          <DataField>TimeReceived_RFQHeader</DataField>
+        </Field>
+        <Field Name="BizTalkPurchaseQuote_RFQHeader">
+          <DataField>BizTalkPurchaseQuote_RFQHeader</DataField>
+        </Field>
+        <Field Name="BizTalkPurchOrderCnfmn_RFQHeader">
+          <DataField>BizTalkPurchOrderCnfmn_RFQHeader</DataField>
+        </Field>
+        <Field Name="BizTalkPurchaseInvoice_RFQHeader">
+          <DataField>BizTalkPurchaseInvoice_RFQHeader</DataField>
+        </Field>
+        <Field Name="BizTalkPurchaseReceipt_RFQHeader">
+          <DataField>BizTalkPurchaseReceipt_RFQHeader</DataField>
+        </Field>
+        <Field Name="BizTalkPurchaseCreditMemo_RFQHeader">
+          <DataField>BizTalkPurchaseCreditMemo_RFQHeader</DataField>
+        </Field>
+        <Field Name="DateSent_RFQHeader">
+          <DataField>DateSent_RFQHeader</DataField>
+        </Field>
+        <Field Name="TimeSent_RFQHeader">
+          <DataField>TimeSent_RFQHeader</DataField>
+        </Field>
+        <Field Name="BizTalkRequestforPurchQte_RFQHeader">
+          <DataField>BizTalkRequestforPurchQte_RFQHeader</DataField>
+        </Field>
+        <Field Name="BizTalkPurchaseOrder_RFQHeader">
+          <DataField>BizTalkPurchaseOrder_RFQHeader</DataField>
+        </Field>
+        <Field Name="VendorQuoteNo_RFQHeader">
+          <DataField>VendorQuoteNo_RFQHeader</DataField>
+        </Field>
+        <Field Name="BizTalkDocumentSent_RFQHeader">
+          <DataField>BizTalkDocumentSent_RFQHeader</DataField>
+        </Field>
+        <Field Name="DocumentType_RFQLines">
+          <DataField>DocumentType_RFQLines</DataField>
+        </Field>
+        <Field Name="BuyfromVendorNo_RFQLines">
+          <DataField>BuyfromVendorNo_RFQLines</DataField>
+        </Field>
+        <Field Name="DocumentNo_RFQLines">
+          <DataField>DocumentNo_RFQLines</DataField>
+        </Field>
+        <Field Name="LineNo_RFQLines">
+          <DataField>LineNo_RFQLines</DataField>
+        </Field>
+        <Field Name="Type_RFQLines">
+          <DataField>Type_RFQLines</DataField>
+        </Field>
+        <Field Name="No_RFQLines">
+          <DataField>No_RFQLines</DataField>
+        </Field>
+        <Field Name="LocationCode_RFQLines">
+          <DataField>LocationCode_RFQLines</DataField>
+        </Field>
+        <Field Name="PostingGroup_RFQLines">
+          <DataField>PostingGroup_RFQLines</DataField>
+        </Field>
+        <Field Name="ExpectedReceiptDate_RFQLines">
+          <DataField>ExpectedReceiptDate_RFQLines</DataField>
+        </Field>
+        <Field Name="Description_RFQLines">
+          <DataField>Description_RFQLines</DataField>
+        </Field>
+        <Field Name="Description2_RFQLines">
+          <DataField>Description2_RFQLines</DataField>
+        </Field>
+        <Field Name="UnitofMeasure_RFQLines">
+          <DataField>UnitofMeasure_RFQLines</DataField>
+        </Field>
+        <Field Name="Quantity_RFQLines">
+          <DataField>Quantity_RFQLines</DataField>
+        </Field>
+        <Field Name="Quantity_RFQLinesFormat">
+          <DataField>Quantity_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="OutstandingQuantity_RFQLines">
+          <DataField>OutstandingQuantity_RFQLines</DataField>
+        </Field>
+        <Field Name="OutstandingQuantity_RFQLinesFormat">
+          <DataField>OutstandingQuantity_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="QtytoInvoice_RFQLines">
+          <DataField>QtytoInvoice_RFQLines</DataField>
+        </Field>
+        <Field Name="QtytoInvoice_RFQLinesFormat">
+          <DataField>QtytoInvoice_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="QtytoReceive_RFQLines">
+          <DataField>QtytoReceive_RFQLines</DataField>
+        </Field>
+        <Field Name="QtytoReceive_RFQLinesFormat">
+          <DataField>QtytoReceive_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="DirectUnitCost_RFQLines">
+          <DataField>DirectUnitCost_RFQLines</DataField>
+        </Field>
+        <Field Name="DirectUnitCost_RFQLinesFormat">
+          <DataField>DirectUnitCost_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="UnitCostLCY_RFQLines">
+          <DataField>UnitCostLCY_RFQLines</DataField>
+        </Field>
+        <Field Name="UnitCostLCY_RFQLinesFormat">
+          <DataField>UnitCostLCY_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="VAT_RFQLines">
+          <DataField>VAT_RFQLines</DataField>
+        </Field>
+        <Field Name="VAT_RFQLinesFormat">
+          <DataField>VAT_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="LineDiscount_RFQLines">
+          <DataField>LineDiscount_RFQLines</DataField>
+        </Field>
+        <Field Name="LineDiscount_RFQLinesFormat">
+          <DataField>LineDiscount_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="LineDiscountAmount_RFQLines">
+          <DataField>LineDiscountAmount_RFQLines</DataField>
+        </Field>
+        <Field Name="LineDiscountAmount_RFQLinesFormat">
+          <DataField>LineDiscountAmount_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="Amount_RFQLines">
+          <DataField>Amount_RFQLines</DataField>
+        </Field>
+        <Field Name="Amount_RFQLinesFormat">
+          <DataField>Amount_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="AmountIncludingVAT_RFQLines">
+          <DataField>AmountIncludingVAT_RFQLines</DataField>
+        </Field>
+        <Field Name="AmountIncludingVAT_RFQLinesFormat">
+          <DataField>AmountIncludingVAT_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="UnitPriceLCY_RFQLines">
+          <DataField>UnitPriceLCY_RFQLines</DataField>
+        </Field>
+        <Field Name="UnitPriceLCY_RFQLinesFormat">
+          <DataField>UnitPriceLCY_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="AllowInvoiceDisc_RFQLines">
+          <DataField>AllowInvoiceDisc_RFQLines</DataField>
+        </Field>
+        <Field Name="GrossWeight_RFQLines">
+          <DataField>GrossWeight_RFQLines</DataField>
+        </Field>
+        <Field Name="GrossWeight_RFQLinesFormat">
+          <DataField>GrossWeight_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="NetWeight_RFQLines">
+          <DataField>NetWeight_RFQLines</DataField>
+        </Field>
+        <Field Name="NetWeight_RFQLinesFormat">
+          <DataField>NetWeight_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="UnitsperParcel_RFQLines">
+          <DataField>UnitsperParcel_RFQLines</DataField>
+        </Field>
+        <Field Name="UnitsperParcel_RFQLinesFormat">
+          <DataField>UnitsperParcel_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="UnitVolume_RFQLines">
+          <DataField>UnitVolume_RFQLines</DataField>
+        </Field>
+        <Field Name="UnitVolume_RFQLinesFormat">
+          <DataField>UnitVolume_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="AppltoItemEntry_RFQLines">
+          <DataField>AppltoItemEntry_RFQLines</DataField>
+        </Field>
+        <Field Name="ShortcutDimension1Code_RFQLines">
+          <DataField>ShortcutDimension1Code_RFQLines</DataField>
+        </Field>
+        <Field Name="ShortcutDimension2Code_RFQLines">
+          <DataField>ShortcutDimension2Code_RFQLines</DataField>
+        </Field>
+        <Field Name="JobNo_RFQLines">
+          <DataField>JobNo_RFQLines</DataField>
+        </Field>
+        <Field Name="IndirectCost_RFQLines">
+          <DataField>IndirectCost_RFQLines</DataField>
+        </Field>
+        <Field Name="IndirectCost_RFQLinesFormat">
+          <DataField>IndirectCost_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="OutstandingAmount_RFQLines">
+          <DataField>OutstandingAmount_RFQLines</DataField>
+        </Field>
+        <Field Name="OutstandingAmount_RFQLinesFormat">
+          <DataField>OutstandingAmount_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="QtyRcdNotInvoiced_RFQLines">
+          <DataField>QtyRcdNotInvoiced_RFQLines</DataField>
+        </Field>
+        <Field Name="QtyRcdNotInvoiced_RFQLinesFormat">
+          <DataField>QtyRcdNotInvoiced_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="AmtRcdNotInvoiced_RFQLines">
+          <DataField>AmtRcdNotInvoiced_RFQLines</DataField>
+        </Field>
+        <Field Name="AmtRcdNotInvoiced_RFQLinesFormat">
+          <DataField>AmtRcdNotInvoiced_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="QuantityReceived_RFQLines">
+          <DataField>QuantityReceived_RFQLines</DataField>
+        </Field>
+        <Field Name="QuantityReceived_RFQLinesFormat">
+          <DataField>QuantityReceived_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="QuantityInvoiced_RFQLines">
+          <DataField>QuantityInvoiced_RFQLines</DataField>
+        </Field>
+        <Field Name="QuantityInvoiced_RFQLinesFormat">
+          <DataField>QuantityInvoiced_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="ReceiptNo_RFQLines">
+          <DataField>ReceiptNo_RFQLines</DataField>
+        </Field>
+        <Field Name="ReceiptLineNo_RFQLines">
+          <DataField>ReceiptLineNo_RFQLines</DataField>
+        </Field>
+        <Field Name="Profit_RFQLines">
+          <DataField>Profit_RFQLines</DataField>
+        </Field>
+        <Field Name="Profit_RFQLinesFormat">
+          <DataField>Profit_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="PaytoVendorNo_RFQLines">
+          <DataField>PaytoVendorNo_RFQLines</DataField>
+        </Field>
+        <Field Name="InvDiscountAmount_RFQLines">
+          <DataField>InvDiscountAmount_RFQLines</DataField>
+        </Field>
+        <Field Name="InvDiscountAmount_RFQLinesFormat">
+          <DataField>InvDiscountAmount_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="VendorItemNo_RFQLines">
+          <DataField>VendorItemNo_RFQLines</DataField>
+        </Field>
+        <Field Name="SalesOrderNo_RFQLines">
+          <DataField>SalesOrderNo_RFQLines</DataField>
+        </Field>
+        <Field Name="SalesOrderLineNo_RFQLines">
+          <DataField>SalesOrderLineNo_RFQLines</DataField>
+        </Field>
+        <Field Name="DropShipment_RFQLines">
+          <DataField>DropShipment_RFQLines</DataField>
+        </Field>
+        <Field Name="GenBusPostingGroup_RFQLines">
+          <DataField>GenBusPostingGroup_RFQLines</DataField>
+        </Field>
+        <Field Name="GenProdPostingGroup_RFQLines">
+          <DataField>GenProdPostingGroup_RFQLines</DataField>
+        </Field>
+        <Field Name="VATCalculationType_RFQLines">
+          <DataField>VATCalculationType_RFQLines</DataField>
+        </Field>
+        <Field Name="TransactionType_RFQLines">
+          <DataField>TransactionType_RFQLines</DataField>
+        </Field>
+        <Field Name="TransportMethod_RFQLines">
+          <DataField>TransportMethod_RFQLines</DataField>
+        </Field>
+        <Field Name="AttachedtoLineNo_RFQLines">
+          <DataField>AttachedtoLineNo_RFQLines</DataField>
+        </Field>
+        <Field Name="EntryPoint_RFQLines">
+          <DataField>EntryPoint_RFQLines</DataField>
+        </Field>
+        <Field Name="Area_RFQLines">
+          <DataField>Area_RFQLines</DataField>
+        </Field>
+        <Field Name="TransactionSpecification_RFQLines">
+          <DataField>TransactionSpecification_RFQLines</DataField>
+        </Field>
+        <Field Name="TaxAreaCode_RFQLines">
+          <DataField>TaxAreaCode_RFQLines</DataField>
+        </Field>
+        <Field Name="TaxLiable_RFQLines">
+          <DataField>TaxLiable_RFQLines</DataField>
+        </Field>
+        <Field Name="TaxGroupCode_RFQLines">
+          <DataField>TaxGroupCode_RFQLines</DataField>
+        </Field>
+        <Field Name="UseTax_RFQLines">
+          <DataField>UseTax_RFQLines</DataField>
+        </Field>
+        <Field Name="VATBusPostingGroup_RFQLines">
+          <DataField>VATBusPostingGroup_RFQLines</DataField>
+        </Field>
+        <Field Name="VATProdPostingGroup_RFQLines">
+          <DataField>VATProdPostingGroup_RFQLines</DataField>
+        </Field>
+        <Field Name="CurrencyCode_RFQLines">
+          <DataField>CurrencyCode_RFQLines</DataField>
+        </Field>
+        <Field Name="OutstandingAmountLCY_RFQLines">
+          <DataField>OutstandingAmountLCY_RFQLines</DataField>
+        </Field>
+        <Field Name="OutstandingAmountLCY_RFQLinesFormat">
+          <DataField>OutstandingAmountLCY_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="AmtRcdNotInvoicedLCY_RFQLines">
+          <DataField>AmtRcdNotInvoicedLCY_RFQLines</DataField>
+        </Field>
+        <Field Name="AmtRcdNotInvoicedLCY_RFQLinesFormat">
+          <DataField>AmtRcdNotInvoicedLCY_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="ReservedQuantity_RFQLines">
+          <DataField>ReservedQuantity_RFQLines</DataField>
+        </Field>
+        <Field Name="ReservedQuantity_RFQLinesFormat">
+          <DataField>ReservedQuantity_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="BlanketOrderNo_RFQLines">
+          <DataField>BlanketOrderNo_RFQLines</DataField>
+        </Field>
+        <Field Name="BlanketOrderLineNo_RFQLines">
+          <DataField>BlanketOrderLineNo_RFQLines</DataField>
+        </Field>
+        <Field Name="VATBaseAmount_RFQLines">
+          <DataField>VATBaseAmount_RFQLines</DataField>
+        </Field>
+        <Field Name="VATBaseAmount_RFQLinesFormat">
+          <DataField>VATBaseAmount_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="UnitCost_RFQLines">
+          <DataField>UnitCost_RFQLines</DataField>
+        </Field>
+        <Field Name="UnitCost_RFQLinesFormat">
+          <DataField>UnitCost_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="SystemCreatedEntry_RFQLines">
+          <DataField>SystemCreatedEntry_RFQLines</DataField>
+        </Field>
+        <Field Name="LineAmount_RFQLines">
+          <DataField>LineAmount_RFQLines</DataField>
+        </Field>
+        <Field Name="LineAmount_RFQLinesFormat">
+          <DataField>LineAmount_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="VATDifference_RFQLines">
+          <DataField>VATDifference_RFQLines</DataField>
+        </Field>
+        <Field Name="VATDifference_RFQLinesFormat">
+          <DataField>VATDifference_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="InvDiscAmounttoInvoice_RFQLines">
+          <DataField>InvDiscAmounttoInvoice_RFQLines</DataField>
+        </Field>
+        <Field Name="InvDiscAmounttoInvoice_RFQLinesFormat">
+          <DataField>InvDiscAmounttoInvoice_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="VATIdentifier_RFQLines">
+          <DataField>VATIdentifier_RFQLines</DataField>
+        </Field>
+        <Field Name="ICPartnerRefType_RFQLines">
+          <DataField>ICPartnerRefType_RFQLines</DataField>
+        </Field>
+        <Field Name="ICPartnerReference_RFQLines">
+          <DataField>ICPartnerReference_RFQLines</DataField>
+        </Field>
+        <Field Name="Prepayment_RFQLines">
+          <DataField>Prepayment_RFQLines</DataField>
+        </Field>
+        <Field Name="Prepayment_RFQLinesFormat">
+          <DataField>Prepayment_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="PrepmtLineAmount_RFQLines">
+          <DataField>PrepmtLineAmount_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepmtLineAmount_RFQLinesFormat">
+          <DataField>PrepmtLineAmount_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="PrepmtAmtInv_RFQLines">
+          <DataField>PrepmtAmtInv_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepmtAmtInv_RFQLinesFormat">
+          <DataField>PrepmtAmtInv_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="PrepmtAmtInclVAT_RFQLines">
+          <DataField>PrepmtAmtInclVAT_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepmtAmtInclVAT_RFQLinesFormat">
+          <DataField>PrepmtAmtInclVAT_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="PrepaymentAmount_RFQLines">
+          <DataField>PrepaymentAmount_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepaymentAmount_RFQLinesFormat">
+          <DataField>PrepaymentAmount_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="PrepmtVATBaseAmt_RFQLines">
+          <DataField>PrepmtVATBaseAmt_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepmtVATBaseAmt_RFQLinesFormat">
+          <DataField>PrepmtVATBaseAmt_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="PrepaymentVAT_RFQLines">
+          <DataField>PrepaymentVAT_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepaymentVAT_RFQLinesFormat">
+          <DataField>PrepaymentVAT_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="PrepmtVATCalcType_RFQLines">
+          <DataField>PrepmtVATCalcType_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepaymentVATIdentifier_RFQLines">
+          <DataField>PrepaymentVATIdentifier_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepaymentTaxAreaCode_RFQLines">
+          <DataField>PrepaymentTaxAreaCode_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepaymentTaxLiable_RFQLines">
+          <DataField>PrepaymentTaxLiable_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepaymentTaxGroupCode_RFQLines">
+          <DataField>PrepaymentTaxGroupCode_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepmtAmttoDeduct_RFQLines">
+          <DataField>PrepmtAmttoDeduct_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepmtAmttoDeduct_RFQLinesFormat">
+          <DataField>PrepmtAmttoDeduct_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="PrepmtAmtDeducted_RFQLines">
+          <DataField>PrepmtAmtDeducted_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepmtAmtDeducted_RFQLinesFormat">
+          <DataField>PrepmtAmtDeducted_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="PrepaymentLine_RFQLines">
+          <DataField>PrepaymentLine_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepmtAmountInvInclVAT_RFQLines">
+          <DataField>PrepmtAmountInvInclVAT_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepmtAmountInvInclVAT_RFQLinesFormat">
+          <DataField>PrepmtAmountInvInclVAT_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="PrepmtAmountInvLCY_RFQLines">
+          <DataField>PrepmtAmountInvLCY_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepmtAmountInvLCY_RFQLinesFormat">
+          <DataField>PrepmtAmountInvLCY_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="ICPartnerCode_RFQLines">
+          <DataField>ICPartnerCode_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepaymentVATDifference_RFQLines">
+          <DataField>PrepaymentVATDifference_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepaymentVATDifference_RFQLinesFormat">
+          <DataField>PrepaymentVATDifference_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="PrepmtVATDifftoDeduct_RFQLines">
+          <DataField>PrepmtVATDifftoDeduct_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepmtVATDifftoDeduct_RFQLinesFormat">
+          <DataField>PrepmtVATDifftoDeduct_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="PrepmtVATDiffDeducted_RFQLines">
+          <DataField>PrepmtVATDiffDeducted_RFQLines</DataField>
+        </Field>
+        <Field Name="PrepmtVATDiffDeducted_RFQLinesFormat">
+          <DataField>PrepmtVATDiffDeducted_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="JobTaskNo_RFQLines">
+          <DataField>JobTaskNo_RFQLines</DataField>
+        </Field>
+        <Field Name="JobLineType_RFQLines">
+          <DataField>JobLineType_RFQLines</DataField>
+        </Field>
+        <Field Name="JobUnitPrice_RFQLines">
+          <DataField>JobUnitPrice_RFQLines</DataField>
+        </Field>
+        <Field Name="JobUnitPrice_RFQLinesFormat">
+          <DataField>JobUnitPrice_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="JobTotalPrice_RFQLines">
+          <DataField>JobTotalPrice_RFQLines</DataField>
+        </Field>
+        <Field Name="JobTotalPrice_RFQLinesFormat">
+          <DataField>JobTotalPrice_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="JobLineAmount_RFQLines">
+          <DataField>JobLineAmount_RFQLines</DataField>
+        </Field>
+        <Field Name="JobLineAmount_RFQLinesFormat">
+          <DataField>JobLineAmount_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="JobLineDiscountAmount_RFQLines">
+          <DataField>JobLineDiscountAmount_RFQLines</DataField>
+        </Field>
+        <Field Name="JobLineDiscountAmount_RFQLinesFormat">
+          <DataField>JobLineDiscountAmount_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="JobLineDiscount_RFQLines">
+          <DataField>JobLineDiscount_RFQLines</DataField>
+        </Field>
+        <Field Name="JobLineDiscount_RFQLinesFormat">
+          <DataField>JobLineDiscount_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="JobUnitPriceLCY_RFQLines">
+          <DataField>JobUnitPriceLCY_RFQLines</DataField>
+        </Field>
+        <Field Name="JobUnitPriceLCY_RFQLinesFormat">
+          <DataField>JobUnitPriceLCY_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="JobTotalPriceLCY_RFQLines">
+          <DataField>JobTotalPriceLCY_RFQLines</DataField>
+        </Field>
+        <Field Name="JobTotalPriceLCY_RFQLinesFormat">
+          <DataField>JobTotalPriceLCY_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="JobLineAmountLCY_RFQLines">
+          <DataField>JobLineAmountLCY_RFQLines</DataField>
+        </Field>
+        <Field Name="JobLineAmountLCY_RFQLinesFormat">
+          <DataField>JobLineAmountLCY_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="JobLineDiscAmountLCY_RFQLines">
+          <DataField>JobLineDiscAmountLCY_RFQLines</DataField>
+        </Field>
+        <Field Name="JobLineDiscAmountLCY_RFQLinesFormat">
+          <DataField>JobLineDiscAmountLCY_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="JobCurrencyFactor_RFQLines">
+          <DataField>JobCurrencyFactor_RFQLines</DataField>
+        </Field>
+        <Field Name="JobCurrencyFactor_RFQLinesFormat">
+          <DataField>JobCurrencyFactor_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="JobCurrencyCode_RFQLines">
+          <DataField>JobCurrencyCode_RFQLines</DataField>
+        </Field>
+        <Field Name="ProdOrderNo_RFQLines">
+          <DataField>ProdOrderNo_RFQLines</DataField>
+        </Field>
+        <Field Name="VariantCode_RFQLines">
+          <DataField>VariantCode_RFQLines</DataField>
+        </Field>
+        <Field Name="BinCode_RFQLines">
+          <DataField>BinCode_RFQLines</DataField>
+        </Field>
+        <Field Name="QtyperUnitofMeasure_RFQLines">
+          <DataField>QtyperUnitofMeasure_RFQLines</DataField>
+        </Field>
+        <Field Name="QtyperUnitofMeasure_RFQLinesFormat">
+          <DataField>QtyperUnitofMeasure_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="UnitofMeasureCode_RFQLines">
+          <DataField>UnitofMeasureCode_RFQLines</DataField>
+        </Field>
+        <Field Name="QuantityBase_RFQLines">
+          <DataField>QuantityBase_RFQLines</DataField>
+        </Field>
+        <Field Name="QuantityBase_RFQLinesFormat">
+          <DataField>QuantityBase_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="OutstandingQtyBase_RFQLines">
+          <DataField>OutstandingQtyBase_RFQLines</DataField>
+        </Field>
+        <Field Name="OutstandingQtyBase_RFQLinesFormat">
+          <DataField>OutstandingQtyBase_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="QtytoInvoiceBase_RFQLines">
+          <DataField>QtytoInvoiceBase_RFQLines</DataField>
+        </Field>
+        <Field Name="QtytoInvoiceBase_RFQLinesFormat">
+          <DataField>QtytoInvoiceBase_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="QtytoReceiveBase_RFQLines">
+          <DataField>QtytoReceiveBase_RFQLines</DataField>
+        </Field>
+        <Field Name="QtytoReceiveBase_RFQLinesFormat">
+          <DataField>QtytoReceiveBase_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="QtyRcdNotInvoicedBase_RFQLines">
+          <DataField>QtyRcdNotInvoicedBase_RFQLines</DataField>
+        </Field>
+        <Field Name="QtyRcdNotInvoicedBase_RFQLinesFormat">
+          <DataField>QtyRcdNotInvoicedBase_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="QtyReceivedBase_RFQLines">
+          <DataField>QtyReceivedBase_RFQLines</DataField>
+        </Field>
+        <Field Name="QtyReceivedBase_RFQLinesFormat">
+          <DataField>QtyReceivedBase_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="QtyInvoicedBase_RFQLines">
+          <DataField>QtyInvoicedBase_RFQLines</DataField>
+        </Field>
+        <Field Name="QtyInvoicedBase_RFQLinesFormat">
+          <DataField>QtyInvoicedBase_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="ReservedQtyBase_RFQLines">
+          <DataField>ReservedQtyBase_RFQLines</DataField>
+        </Field>
+        <Field Name="ReservedQtyBase_RFQLinesFormat">
+          <DataField>ReservedQtyBase_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="FAPostingDate_RFQLines">
+          <DataField>FAPostingDate_RFQLines</DataField>
+        </Field>
+        <Field Name="FAPostingType_RFQLines">
+          <DataField>FAPostingType_RFQLines</DataField>
+        </Field>
+        <Field Name="DepreciationBookCode_RFQLines">
+          <DataField>DepreciationBookCode_RFQLines</DataField>
+        </Field>
+        <Field Name="SalvageValue_RFQLines">
+          <DataField>SalvageValue_RFQLines</DataField>
+        </Field>
+        <Field Name="SalvageValue_RFQLinesFormat">
+          <DataField>SalvageValue_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="DepruntilFAPostingDate_RFQLines">
+          <DataField>DepruntilFAPostingDate_RFQLines</DataField>
+        </Field>
+        <Field Name="DeprAcquisitionCost_RFQLines">
+          <DataField>DeprAcquisitionCost_RFQLines</DataField>
+        </Field>
+        <Field Name="MaintenanceCode_RFQLines">
+          <DataField>MaintenanceCode_RFQLines</DataField>
+        </Field>
+        <Field Name="InsuranceNo_RFQLines">
+          <DataField>InsuranceNo_RFQLines</DataField>
+        </Field>
+        <Field Name="BudgetedFANo_RFQLines">
+          <DataField>BudgetedFANo_RFQLines</DataField>
+        </Field>
+        <Field Name="DuplicateinDepreciationBook_RFQLines">
+          <DataField>DuplicateinDepreciationBook_RFQLines</DataField>
+        </Field>
+        <Field Name="UseDuplicationList_RFQLines">
+          <DataField>UseDuplicationList_RFQLines</DataField>
+        </Field>
+        <Field Name="ResponsibilityCenter_RFQLines">
+          <DataField>ResponsibilityCenter_RFQLines</DataField>
+        </Field>
+        <Field Name="CrossReferenceNo_RFQLines">
+          <DataField>CrossReferenceNo_RFQLines</DataField>
+        </Field>
+        <Field Name="UnitofMeasureCrossRef_RFQLines">
+          <DataField>UnitofMeasureCrossRef_RFQLines</DataField>
+        </Field>
+        <Field Name="CrossReferenceType_RFQLines">
+          <DataField>CrossReferenceType_RFQLines</DataField>
+        </Field>
+        <Field Name="CrossReferenceTypeNo_RFQLines">
+          <DataField>CrossReferenceTypeNo_RFQLines</DataField>
+        </Field>
+        <Field Name="ItemCategoryCode_RFQLines">
+          <DataField>ItemCategoryCode_RFQLines</DataField>
+        </Field>
+        <Field Name="Nonstock_RFQLines">
+          <DataField>Nonstock_RFQLines</DataField>
+        </Field>
+        <Field Name="PurchasingCode_RFQLines">
+          <DataField>PurchasingCode_RFQLines</DataField>
+        </Field>
+        <Field Name="ProductGroupCode_RFQLines">
+          <DataField>ProductGroupCode_RFQLines</DataField>
+        </Field>
+        <Field Name="SpecialOrder_RFQLines">
+          <DataField>SpecialOrder_RFQLines</DataField>
+        </Field>
+        <Field Name="SpecialOrderSalesNo_RFQLines">
+          <DataField>SpecialOrderSalesNo_RFQLines</DataField>
+        </Field>
+        <Field Name="SpecialOrderSalesLineNo_RFQLines">
+          <DataField>SpecialOrderSalesLineNo_RFQLines</DataField>
+        </Field>
+        <Field Name="WhseOutstandingQtyBase_RFQLines">
+          <DataField>WhseOutstandingQtyBase_RFQLines</DataField>
+        </Field>
+        <Field Name="WhseOutstandingQtyBase_RFQLinesFormat">
+          <DataField>WhseOutstandingQtyBase_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="CompletelyReceived_RFQLines">
+          <DataField>CompletelyReceived_RFQLines</DataField>
+        </Field>
+        <Field Name="RequestedReceiptDate_RFQLines">
+          <DataField>RequestedReceiptDate_RFQLines</DataField>
+        </Field>
+        <Field Name="PromisedReceiptDate_RFQLines">
+          <DataField>PromisedReceiptDate_RFQLines</DataField>
+        </Field>
+        <Field Name="LeadTimeCalculation_RFQLines">
+          <DataField>LeadTimeCalculation_RFQLines</DataField>
+        </Field>
+        <Field Name="InboundWhseHandlingTime_RFQLines">
+          <DataField>InboundWhseHandlingTime_RFQLines</DataField>
+        </Field>
+        <Field Name="PlannedReceiptDate_RFQLines">
+          <DataField>PlannedReceiptDate_RFQLines</DataField>
+        </Field>
+        <Field Name="OrderDate_RFQLines">
+          <DataField>OrderDate_RFQLines</DataField>
+        </Field>
+        <Field Name="AllowItemChargeAssignment_RFQLines">
+          <DataField>AllowItemChargeAssignment_RFQLines</DataField>
+        </Field>
+        <Field Name="QtytoAssign_RFQLines">
+          <DataField>QtytoAssign_RFQLines</DataField>
+        </Field>
+        <Field Name="QtytoAssign_RFQLinesFormat">
+          <DataField>QtytoAssign_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="QtyAssigned_RFQLines">
+          <DataField>QtyAssigned_RFQLines</DataField>
+        </Field>
+        <Field Name="QtyAssigned_RFQLinesFormat">
+          <DataField>QtyAssigned_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="ReturnQtytoShip_RFQLines">
+          <DataField>ReturnQtytoShip_RFQLines</DataField>
+        </Field>
+        <Field Name="ReturnQtytoShip_RFQLinesFormat">
+          <DataField>ReturnQtytoShip_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="ReturnQtytoShipBase_RFQLines">
+          <DataField>ReturnQtytoShipBase_RFQLines</DataField>
+        </Field>
+        <Field Name="ReturnQtytoShipBase_RFQLinesFormat">
+          <DataField>ReturnQtytoShipBase_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="ReturnQtyShippedNotInvd_RFQLines">
+          <DataField>ReturnQtyShippedNotInvd_RFQLines</DataField>
+        </Field>
+        <Field Name="ReturnQtyShippedNotInvd_RFQLinesFormat">
+          <DataField>ReturnQtyShippedNotInvd_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="RetQtyShpdNotInvdBase_RFQLines">
+          <DataField>RetQtyShpdNotInvdBase_RFQLines</DataField>
+        </Field>
+        <Field Name="RetQtyShpdNotInvdBase_RFQLinesFormat">
+          <DataField>RetQtyShpdNotInvdBase_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="ReturnShpdNotInvd_RFQLines">
+          <DataField>ReturnShpdNotInvd_RFQLines</DataField>
+        </Field>
+        <Field Name="ReturnShpdNotInvd_RFQLinesFormat">
+          <DataField>ReturnShpdNotInvd_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="ReturnShpdNotInvdLCY_RFQLines">
+          <DataField>ReturnShpdNotInvdLCY_RFQLines</DataField>
+        </Field>
+        <Field Name="ReturnShpdNotInvdLCY_RFQLinesFormat">
+          <DataField>ReturnShpdNotInvdLCY_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="ReturnQtyShipped_RFQLines">
+          <DataField>ReturnQtyShipped_RFQLines</DataField>
+        </Field>
+        <Field Name="ReturnQtyShipped_RFQLinesFormat">
+          <DataField>ReturnQtyShipped_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="ReturnQtyShippedBase_RFQLines">
+          <DataField>ReturnQtyShippedBase_RFQLines</DataField>
+        </Field>
+        <Field Name="ReturnQtyShippedBase_RFQLinesFormat">
+          <DataField>ReturnQtyShippedBase_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="ReturnShipmentNo_RFQLines">
+          <DataField>ReturnShipmentNo_RFQLines</DataField>
+        </Field>
+        <Field Name="ReturnShipmentLineNo_RFQLines">
+          <DataField>ReturnShipmentLineNo_RFQLines</DataField>
+        </Field>
+        <Field Name="ReturnReasonCode_RFQLines">
+          <DataField>ReturnReasonCode_RFQLines</DataField>
+        </Field>
+        <Field Name="Committed_RFQLines">
+          <DataField>Committed_RFQLines</DataField>
+        </Field>
+        <Field Name="ExpenseCode_RFQLines">
+          <DataField>ExpenseCode_RFQLines</DataField>
+        </Field>
+        <Field Name="AssetNo_RFQLines">
+          <DataField>AssetNo_RFQLines</DataField>
+        </Field>
+        <Field Name="Specifications_RFQLines">
+          <DataField>Specifications_RFQLines</DataField>
+        </Field>
+        <Field Name="LowestQuotePrice_RFQLines">
+          <DataField>LowestQuotePrice_RFQLines</DataField>
+        </Field>
+        <Field Name="LowestQuotePrice_RFQLinesFormat">
+          <DataField>LowestQuotePrice_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="VendorSelected_RFQLines">
+          <DataField>VendorSelected_RFQLines</DataField>
+        </Field>
+        <Field Name="RequisitionNo_RFQLines">
+          <DataField>RequisitionNo_RFQLines</DataField>
+        </Field>
+        <Field Name="RequisitionLineNo_RFQLines">
+          <DataField>RequisitionLineNo_RFQLines</DataField>
+        </Field>
+        <Field Name="RoutingNo_RFQLines">
+          <DataField>RoutingNo_RFQLines</DataField>
+        </Field>
+        <Field Name="OperationNo_RFQLines">
+          <DataField>OperationNo_RFQLines</DataField>
+        </Field>
+        <Field Name="WorkCenterNo_RFQLines">
+          <DataField>WorkCenterNo_RFQLines</DataField>
+        </Field>
+        <Field Name="Finished_RFQLines">
+          <DataField>Finished_RFQLines</DataField>
+        </Field>
+        <Field Name="ProdOrderLineNo_RFQLines">
+          <DataField>ProdOrderLineNo_RFQLines</DataField>
+        </Field>
+        <Field Name="OverheadRate_RFQLines">
+          <DataField>OverheadRate_RFQLines</DataField>
+        </Field>
+        <Field Name="OverheadRate_RFQLinesFormat">
+          <DataField>OverheadRate_RFQLinesFormat</DataField>
+        </Field>
+        <Field Name="MPSOrder_RFQLines">
+          <DataField>MPSOrder_RFQLines</DataField>
+        </Field>
+        <Field Name="PlanningFlexibility_RFQLines">
+          <DataField>PlanningFlexibility_RFQLines</DataField>
+        </Field>
+        <Field Name="SafetyLeadTime_RFQLines">
+          <DataField>SafetyLeadTime_RFQLines</DataField>
+        </Field>
+        <Field Name="RoutingReferenceNo_RFQLines">
+          <DataField>RoutingReferenceNo_RFQLines</DataField>
+        </Field>
+        <Field Name="serialno_">
+          <DataField>serialno_</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

@@ -1,0 +1,362 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="Course_Registration__Student_No__">
+          <DataField>Course_Registration__Student_No__</DataField>
+        </Field>
+        <Field Name="Course_Registration__Registration_Date_">
+          <DataField>Course_Registration__Registration_Date_</DataField>
+        </Field>
+        <Field Name="Course_Registration__Student_Type_">
+          <DataField>Course_Registration__Student_Type_</DataField>
+        </Field>
+        <Field Name="Stages_Description">
+          <DataField>Stages_Description</DataField>
+        </Field>
+        <Field Name="Cust_Name">
+          <DataField>Cust_Name</DataField>
+        </Field>
+        <Field Name="Prog_Description">
+          <DataField>Prog_Description</DataField>
+        </Field>
+        <Field Name="Course_Registration__Course_Registration__Semester">
+          <DataField>Course_Registration__Course_Registration__Semester</DataField>
+        </Field>
+        <Field Name="Course_Registration_Entry_No_">
+          <DataField>Course_Registration_Entry_No_</DataField>
+        </Field>
+        <Field Name="Course_Registration__Student_No__Caption">
+          <DataField>Course_Registration__Student_No__Caption</DataField>
+        </Field>
+        <Field Name="Course_Registration__Registration_Date_Caption">
+          <DataField>Course_Registration__Registration_Date_Caption</DataField>
+        </Field>
+        <Field Name="Mode_of_StudyCaption">
+          <DataField>Mode_of_StudyCaption</DataField>
+        </Field>
+        <Field Name="ACADEMIC_RESULT_SLIPCaption">
+          <DataField>ACADEMIC_RESULT_SLIPCaption</DataField>
+        </Field>
+        <Field Name="Units_CodeCaption">
+          <DataField>Units_CodeCaption</DataField>
+        </Field>
+        <Field Name="LevelCaption">
+          <DataField>LevelCaption</DataField>
+        </Field>
+        <Field Name="ProgrammeCaption">
+          <DataField>ProgrammeCaption</DataField>
+        </Field>
+        <Field Name="Student_Name_Caption">
+          <DataField>Student_Name_Caption</DataField>
+        </Field>
+        <Field Name="DescriptionCaption">
+          <DataField>DescriptionCaption</DataField>
+        </Field>
+        <Field Name="ResultCaption">
+          <DataField>ResultCaption</DataField>
+        </Field>
+        <Field Name="GradeCaption">
+          <DataField>GradeCaption</DataField>
+        </Field>
+        <Field Name="RemarkCaption">
+          <DataField>RemarkCaption</DataField>
+        </Field>
+        <Field Name="SemesterCaption">
+          <DataField>SemesterCaption</DataField>
+        </Field>
+        <Field Name="Course_Registration_Reg__Transacton_ID">
+          <DataField>Course_Registration_Reg__Transacton_ID</DataField>
+        </Field>
+        <Field Name="Course_Registration_Programme">
+          <DataField>Course_Registration_Programme</DataField>
+        </Field>
+        <Field Name="Course_Registration_Register_for">
+          <DataField>Course_Registration_Register_for</DataField>
+        </Field>
+        <Field Name="Course_Registration_Stage">
+          <DataField>Course_Registration_Stage</DataField>
+        </Field>
+        <Field Name="Course_Registration_Unit">
+          <DataField>Course_Registration_Unit</DataField>
+        </Field>
+        <Field Name="Course_Reg_Faculty">
+          <DataField>Course_Reg_Faculty</DataField>
+        </Field>
+        <Field Name="Faculty_">
+          <DataField>Faculty_</DataField>
+        </Field>
+        <Field Name="Student_Units_Unit">
+          <DataField>Student_Units_Unit</DataField>
+        </Field>
+        <Field Name="UDesc">
+          <DataField>UDesc</DataField>
+        </Field>
+        <Field Name="Student_Units__Student_Units___Total_Score_">
+          <DataField>Student_Units__Student_Units___Total_Score_</DataField>
+        </Field>
+        <Field Name="Student_Units__Student_Units___Total_Score_Format">
+          <DataField>Student_Units__Student_Units___Total_Score_Format</DataField>
+        </Field>
+        <Field Name="Student_Units_Grade">
+          <DataField>Student_Units_Grade</DataField>
+        </Field>
+        <Field Name="MeanGrade">
+          <DataField>MeanGrade</DataField>
+        </Field>
+        <Field Name="Mean_Grade_Caption">
+          <DataField>Mean_Grade_Caption</DataField>
+        </Field>
+        <Field Name="Student_Units_Programme">
+          <DataField>Student_Units_Programme</DataField>
+        </Field>
+        <Field Name="Student_Units_Stage">
+          <DataField>Student_Units_Stage</DataField>
+        </Field>
+        <Field Name="Student_Units_Semester">
+          <DataField>Student_Units_Semester</DataField>
+        </Field>
+        <Field Name="Student_Units_Reg__Transacton_ID">
+          <DataField>Student_Units_Reg__Transacton_ID</DataField>
+        </Field>
+        <Field Name="Student_Units_Student_No_">
+          <DataField>Student_Units_Student_No_</DataField>
+        </Field>
+        <Field Name="Points_">
+          <DataField>Points_</DataField>
+        </Field>
+        <Field Name="Points_Format">
+          <DataField>Points_Format</DataField>
+        </Field>
+        <Field Name="PointsGPA">
+          <DataField>PointsGPA</DataField>
+        </Field>
+        <Field Name="PointsGPAFormat">
+          <DataField>PointsGPAFormat</DataField>
+        </Field>
+        <Field Name="AverageGPA_">
+          <DataField>AverageGPA_</DataField>
+        </Field>
+        <Field Name="AverageGPA_Format">
+          <DataField>AverageGPA_Format</DataField>
+        </Field>
+        <Field Name="Remarks_StudentUnits">
+          <DataField>Remarks_StudentUnits</DataField>
+        </Field>
+        <Field Name="UnitNo_">
+          <DataField>UnitNo_</DataField>
+        </Field>
+        <Field Name="GCode_1">
+          <DataField>GCode_1</DataField>
+        </Field>
+        <Field Name="GCode_2">
+          <DataField>GCode_2</DataField>
+        </Field>
+        <Field Name="GCode_3">
+          <DataField>GCode_3</DataField>
+        </Field>
+        <Field Name="GCode_4">
+          <DataField>GCode_4</DataField>
+        </Field>
+        <Field Name="GCode_5">
+          <DataField>GCode_5</DataField>
+        </Field>
+        <Field Name="GCode_6">
+          <DataField>GCode_6</DataField>
+        </Field>
+        <Field Name="GCode_7">
+          <DataField>GCode_7</DataField>
+        </Field>
+        <Field Name="GCode_8">
+          <DataField>GCode_8</DataField>
+        </Field>
+        <Field Name="GCode_9">
+          <DataField>GCode_9</DataField>
+        </Field>
+        <Field Name="GCode_10">
+          <DataField>GCode_10</DataField>
+        </Field>
+        <Field Name="GCode_11">
+          <DataField>GCode_11</DataField>
+        </Field>
+        <Field Name="GCode_12">
+          <DataField>GCode_12</DataField>
+        </Field>
+        <Field Name="GCode_13">
+          <DataField>GCode_13</DataField>
+        </Field>
+        <Field Name="GCode_14">
+          <DataField>GCode_14</DataField>
+        </Field>
+        <Field Name="GRange_1">
+          <DataField>GRange_1</DataField>
+        </Field>
+        <Field Name="GRange_2">
+          <DataField>GRange_2</DataField>
+        </Field>
+        <Field Name="GRange_3">
+          <DataField>GRange_3</DataField>
+        </Field>
+        <Field Name="GRange_4">
+          <DataField>GRange_4</DataField>
+        </Field>
+        <Field Name="GRange_5">
+          <DataField>GRange_5</DataField>
+        </Field>
+        <Field Name="GRange_6">
+          <DataField>GRange_6</DataField>
+        </Field>
+        <Field Name="GRange_7">
+          <DataField>GRange_7</DataField>
+        </Field>
+        <Field Name="GRange_8">
+          <DataField>GRange_8</DataField>
+        </Field>
+        <Field Name="GRange_9">
+          <DataField>GRange_9</DataField>
+        </Field>
+        <Field Name="GRange_10">
+          <DataField>GRange_10</DataField>
+        </Field>
+        <Field Name="GRange_11">
+          <DataField>GRange_11</DataField>
+        </Field>
+        <Field Name="GRange_12">
+          <DataField>GRange_12</DataField>
+        </Field>
+        <Field Name="GRange_13">
+          <DataField>GRange_13</DataField>
+        </Field>
+        <Field Name="GRange_14">
+          <DataField>GRange_14</DataField>
+        </Field>
+        <Field Name="GRange_15">
+          <DataField>GRange_15</DataField>
+        </Field>
+        <Field Name="GDesc_1">
+          <DataField>GDesc_1</DataField>
+        </Field>
+        <Field Name="GDesc_2">
+          <DataField>GDesc_2</DataField>
+        </Field>
+        <Field Name="GDesc_3">
+          <DataField>GDesc_3</DataField>
+        </Field>
+        <Field Name="GDesc_4">
+          <DataField>GDesc_4</DataField>
+        </Field>
+        <Field Name="GDesc_5">
+          <DataField>GDesc_5</DataField>
+        </Field>
+        <Field Name="Grading_System_Setup1_Description">
+          <DataField>Grading_System_Setup1_Description</DataField>
+        </Field>
+        <Field Name="Grading_System_Setup1_Remarks">
+          <DataField>Grading_System_Setup1_Remarks</DataField>
+        </Field>
+        <Field Name="Grading_System_Setup1__Grading_System_Setup1__Grade">
+          <DataField>Grading_System_Setup1__Grading_System_Setup1__Grade</DataField>
+        </Field>
+        <Field Name="Grading_System_Setup1_RemarksCaption">
+          <DataField>Grading_System_Setup1_RemarksCaption</DataField>
+        </Field>
+        <Field Name="MarksCaption">
+          <DataField>MarksCaption</DataField>
+        </Field>
+        <Field Name="Key_to_Grading_System_Caption">
+          <DataField>Key_to_Grading_System_Caption</DataField>
+        </Field>
+        <Field Name="GradeCaption_Control1102760044">
+          <DataField>GradeCaption_Control1102760044</DataField>
+        </Field>
+        <Field Name="Date_________________________________________________________________________________________________Caption">
+          <DataField>Date_________________________________________________________________________________________________Caption</DataField>
+        </Field>
+        <Field Name="Date__________________________________________________________________________________________________________Caption">
+          <DataField>Date__________________________________________________________________________________________________________Caption</DataField>
+        </Field>
+        <Field Name="Register_________________________________________________________________________________________________Caption">
+          <DataField>Register_________________________________________________________________________________________________Caption</DataField>
+        </Field>
+        <Field Name="Signed_Caption">
+          <DataField>Signed_Caption</DataField>
+        </Field>
+        <Field Name="Range_GradingSystem">
+          <DataField>Range_GradingSystem</DataField>
+        </Field>
+        <Field Name="Grading_System_Setup1_Up_to">
+          <DataField>Grading_System_Setup1_Up_to</DataField>
+        </Field>
+        <Field Name="Grading_System_Setup1_Up_toFormat">
+          <DataField>Grading_System_Setup1_Up_toFormat</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

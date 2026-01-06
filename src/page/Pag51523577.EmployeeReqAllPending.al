@@ -1,0 +1,138 @@
+
+
+page 51523577 "Employee Req All Pending"
+{
+    CardPageID = "Employee Requisition Card";
+    PageType = List;
+    ApplicationArea = All;
+    UsageCategory = Lists;
+    SourceTable = "HR Employee Requisitions";
+    SourceTableView = WHERE(Status = CONST("Pending Approval"));
+
+    layout
+    {
+        area(content)
+        {
+            repeater(General)
+            {
+                field("Job ID"; Rec."Job ID")
+                {
+                }
+                field("Requisition Date"; Rec."Requisition Date")
+                {
+                }
+                field(Priority; Rec.Priority)
+                {
+                }
+                field(Positions; Rec.Positions)
+                {
+                }
+                field(Approved; Rec.Approved)
+                {
+                }
+                field("Date Approved"; Rec."Date Approved")
+                {
+                }
+                field("Job Description"; Rec."Job Description")
+                {
+                }
+                field(Stage; Rec.Stage)
+                {
+                }
+                field(Score; Rec.Score)
+                {
+                }
+                field("Stage Code"; Rec."Stage Code")
+                {
+                }
+                field(Qualified; Rec.Qualified)
+                {
+                }
+                field("Job Supervisor/Manager"; Rec."Job Supervisor/Manager")
+                {
+                }
+                field("Global Dimension 2 Code"; Rec."Global Dimension 2 Code")
+                {
+                }
+                field("Turn Around Time"; Rec."Turn Around Time")
+                {
+                }
+                field("Grace Period"; Rec."Grace Period")
+                {
+                }
+                field(Closed; Rec.Closed)
+                {
+                }
+                field("Requisition Type"; Rec."Requisition Type")
+                {
+                }
+                field("Closing Date"; Rec."Closing Date")
+                {
+                }
+                field(Status; Rec.Status)
+                {
+                }
+                field("Required Positions"; Rec."Required Positions")
+                {
+                }
+                field("Vacant Positions"; Rec."Vacant Positions")
+                {
+                }
+                field("Reason for Request(Other)"; Rec."Reason for Request(Other)")
+                {
+                }
+                field("Any Additional Information"; Rec."Any Additional Information")
+                {
+                }
+                field("Job Grade"; Rec."Job Grade")
+                {
+                }
+                field("Type of Contract Required"; Rec."Type of Contract Required")
+                {
+                }
+                field("Reason For Request"; Rec."Reason For Request")
+                {
+                }
+                field(Requestor; Rec.Requestor)
+                {
+                }
+                field("Requisition No."; Rec."Requisition No.")
+                {
+                }
+                field("Responsibility Center"; Rec."Responsibility Center")
+                {
+                }
+                field(Gender; Rec.Gender)
+                {
+                }
+                field("Job Ref No"; Rec."Job Ref No")
+                {
+                }
+                field(Advertised; Rec.Advertised)
+                {
+                }
+                field("Opening Date"; Rec."Opening Date")
+                {
+                }
+            }
+        }
+        area(factboxes)
+        {
+            systempart(Notes; Notes)
+            {
+            }
+        }
+    }
+
+    actions
+    {
+    }
+
+    trigger OnOpenPage()
+    begin
+        // FILTERGROUP(2);
+        //   SETFILTER(Requestor,'=%1',USERID);
+        //  FILTERGROUP(7);
+    end;
+}
+

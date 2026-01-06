@@ -1,0 +1,218 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="AppraisalNo_">
+          <DataField>AppraisalNo_</DataField>
+        </Field>
+        <Field Name="App_Period">
+          <DataField>App_Period</DataField>
+        </Field>
+        <Field Name="App_Date">
+          <DataField>App_Date</DataField>
+        </Field>
+        <Field Name="App_EmployeeNo_">
+          <DataField>App_EmployeeNo_</DataField>
+        </Field>
+        <Field Name="App_Department">
+          <DataField>App_Department</DataField>
+        </Field>
+        <Field Name="SupComments_">
+          <DataField>SupComments_</DataField>
+        </Field>
+        <Field Name="AppraiseeName_">
+          <DataField>AppraiseeName_</DataField>
+        </Field>
+        <Field Name="SupervisorName_">
+          <DataField>SupervisorName_</DataField>
+        </Field>
+        <Field Name="Signature_">
+          <DataField>Signature_</DataField>
+        </Field>
+        <Field Name="SignatureAppaiser_">
+          <DataField>SignatureAppaiser_</DataField>
+        </Field>
+        <Field Name="TenantMedia1_Content">
+          <DataField>TenantMedia1_Content</DataField>
+        </Field>
+        <Field Name="TenantMedia2_Content">
+          <DataField>TenantMedia2_Content</DataField>
+        </Field>
+        <Field Name="Emp_WeightedScore">
+          <DataField>Emp_WeightedScore</DataField>
+        </Field>
+        <Field Name="Emp_WeightedScoreFormat">
+          <DataField>Emp_WeightedScoreFormat</DataField>
+        </Field>
+        <Field Name="EmpRating_">
+          <DataField>EmpRating_</DataField>
+        </Field>
+        <Field Name="EmpRating_Format">
+          <DataField>EmpRating_Format</DataField>
+        </Field>
+        <Field Name="SupervisorAverage_">
+          <DataField>SupervisorAverage_</DataField>
+        </Field>
+        <Field Name="SupervisorAverage_Format">
+          <DataField>SupervisorAverage_Format</DataField>
+        </Field>
+        <Field Name="PageGroupNo">
+          <DataField>PageGroupNo</DataField>
+        </Field>
+        <Field Name="PageCaption">
+          <DataField>PageCaption</DataField>
+        </Field>
+        <Field Name="STRSUBSTNO_Text000_PeriodText_">
+          <DataField>STRSUBSTNO_Text000_PeriodText_</DataField>
+        </Field>
+        <Field Name="CurrReport_PAGENO">
+          <DataField>CurrReport_PAGENO</DataField>
+        </Field>
+        <Field Name="COMPANYNAME">
+          <DataField>COMPANYNAME</DataField>
+        </Field>
+        <Field Name="USERID">
+          <DataField>USERID</DataField>
+        </Field>
+        <Field Name="CurrReport_PAGENOCaption">
+          <DataField>CurrReport_PAGENOCaption</DataField>
+        </Field>
+        <Field Name="Appraisal_Heading_Type1">
+          <DataField>Appraisal_Heading_Type1</DataField>
+        </Field>
+        <Field Name="HesabuProfGoals1_">
+          <DataField>HesabuProfGoals1_</DataField>
+        </Field>
+        <Field Name="Appraisal_Goal__Proffesional">
+          <DataField>Appraisal_Goal__Proffesional</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Target__Proffesional">
+          <DataField>Appraisal_Perfomance_Target__Proffesional</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Resource__Proffesional">
+          <DataField>Appraisal_Perfomance_Resource__Proffesional</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Weight__Proffesional">
+          <DataField>Appraisal_Perfomance_Weight__Proffesional</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Weight__ProffesionalFormat">
+          <DataField>Appraisal_Perfomance_Weight__ProffesionalFormat</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Actual__Proffesional">
+          <DataField>Appraisal_Perfomance_Actual__Proffesional</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Self__Proffesional">
+          <DataField>Appraisal_Perfomance_Self__Proffesional</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Self__ProffesionalFormat">
+          <DataField>Appraisal_Perfomance_Self__ProffesionalFormat</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Supervisor__Proffesional">
+          <DataField>Appraisal_Perfomance_Supervisor__Proffesional</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Supervisor__ProffesionalFormat">
+          <DataField>Appraisal_Perfomance_Supervisor__ProffesionalFormat</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Rating__Proffesional">
+          <DataField>Appraisal_Perfomance_Rating__Proffesional</DataField>
+        </Field>
+        <Field Name="Appraisal_Perfomance_Rating__ProffesionalFormat">
+          <DataField>Appraisal_Perfomance_Rating__ProffesionalFormat</DataField>
+        </Field>
+        <Field Name="PerfAvg_">
+          <DataField>PerfAvg_</DataField>
+        </Field>
+        <Field Name="PerfAvg_Format">
+          <DataField>PerfAvg_Format</DataField>
+        </Field>
+        <Field Name="AppraisalApprovalHODComm_UserID">
+          <DataField>AppraisalApprovalHODComm_UserID</DataField>
+        </Field>
+        <Field Name="AppraisalApprovalHODComm_Comments">
+          <DataField>AppraisalApprovalHODComm_Comments</DataField>
+        </Field>
+        <Field Name="AppraisalApprovalHODComm_Date">
+          <DataField>AppraisalApprovalHODComm_Date</DataField>
+        </Field>
+        <Field Name="HODName_">
+          <DataField>HODName_</DataField>
+        </Field>
+        <Field Name="HODTitle_">
+          <DataField>HODTitle_</DataField>
+        </Field>
+        <Field Name="HODRowNo_">
+          <DataField>HODRowNo_</DataField>
+        </Field>
+        <Field Name="TenantMedia3_Content">
+          <DataField>TenantMedia3_Content</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>
